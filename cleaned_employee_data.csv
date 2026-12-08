@@ -1,9 +1,0 @@
-Record_ID,Name,Email,Age,Join_Date,Department,Salary
-1,Anita Rao,anita@example.com,22.0,2024-01-12,It,35000.0
-2,Rahul Kumar,rahul@example.com,24.0,,Hr,42000.0
-3,Anita Rao,anita@example.com,22.0,2024-01-12,It,35000.0
-4,Meena S,meena@example.com,22.5,,Finance,40000.0
-5,Arun P,arun@example.com,22.5,,It,38000.0
-6,Divya K,not_provided@example.com,23.0,,Marketing,45000.0
-7,Karthik R,karthik@example.com,26.0,,Hr,39000.0
-8,Sanjay M,sanjay@example.com,21.0,,It,39000.0
