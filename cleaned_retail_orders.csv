@@ -1,0 +1,1197 @@
+order_id,order_date,customer_name,city,state,category,product,quantity,unit_price,discount,payment_method,delivery_status,rating
+ORD-105223,2025-08-13,Harini Naidu,Delhi,Delhi,Home & Kitchen,LED Desk Lamp,2,749.0,,UPI,Returned,
+ORD-104296,,Mohit Verma,Hyderabad,Telangana,Books,Exam Guide,3,549.0,0.05,UPI,Delivered,
+ORD-106042,,Abhishek Sharma,Chennai,Tamil Nadu,Electronics,Bluetooth Speaker,5,1619.0,0.05,UPI,Delivered,4
+ORD-104713,,Kunal Bhat,Ahmedabad,Gujarat,Sports,Cricket Bat,1,1299.0,0.15,Cash on Delivery,Delivered,4
+ORD-106210,2025-05-29,Suresh Kumar,Pune,Maharashtra,Electronics,Bluetooth Speaker,5,1799.0,0.2,UPI,In Transit,
+ORD-104423,2025-06-29,Gaurav Mishra,Delhi,Delhi,Home & Kitchen,Pressure Cooker 3L,4,1439.0,0.0,Card,Delivered,5
+ORD-106863,,Rohan Fernandes,Kolkata,West Bengal,Beauty,Lip Balm,2,134.0,0.25,UPI,Delivered,1
+ORD-107542,,Nandini Desai,Nagpur,Maharashtra,Fashion,Cotton T-shirt,4,399.0,0.15,Card,Delivered,4
+ORD-105050,,Aanya Desai,Hyderabad,Telangana,Books,Story Book Set,1,699.0,0.0,UPI,Delivered,5
+ORD-104537,,Divya Desai,Delhi,Delhi,Home & Kitchen,Pressure Cooker 3L,1,1599.0,0.05,UPI,Delivered,2
+ORD-106367,,Gaurav Rao,Ahmedabad,Gujarat,Home & Kitchen,Steel Water Bottle,1,449.0,0.0,,Delivered,
+ORD-106396,,Bhavna Hegde,Jaipur,Rajasthan,Sports,Yoga Mat,1,569.0,0.05,Card,Delivered,5
+ORD-105101,,Bhavna Yadav,Chennai,Tamil Nadu,Fashion,Cotton T-shirt,3,399.0,0.2,Cash on Delivery,Delivered,
+ORD-105341,,Simran Singh,Hyderabad,Telangana,Books,Exam Guide,1,549.0,0.0,Card,Delivered,5
+ORD-105641,,Lakshmi Rao,Chandigarh,Chandigarh,Books,Notebook Pack of 6,1,249.0,0.2,UPI,Delivered,4
+ORD-104103,,Deepa Agarwal,Lucknow,Uttar Pradesh,Home & Kitchen,Pressure Cooker 3L,1,1599.0,0.2,UPI,Delivered,5
+ORD-104439,,Aditi Banerjee,Delhi,Delhi,Home & Kitchen,LED Desk Lamp,1,749.0,0.1,UPI,Delivered,5
+ORD-104189,,Meera Iyer,Ahmedabad,Gujarat,Beauty,Hair Oil,1,237.0,0.1,Cash on Delivery,Delivered,4
+ORD-106043,,Amit Gupta,Ahmedabad,Gujarat,Beauty,Hair Oil,2,249.0,0.0,UPI,Delivered,5
+ORD-105256,2025-03-04,Yash Chauhan,Chennai,Tamil Nadu,Beauty,Lip Balm,2,149.0,0.15,UPI,Delivered,4
+ORD-106936,,Arnav Desai,Hyderabad,Telangana,Books,Exam Guide,2,549.0,0.0,UPI,Cancelled,
+ORD-105291,,Sneha Menon,Bhubaneswar,Odisha,Electronics,USB-C Cable,5,269.0,0.2,Card,Delivered,
+ORD-106265,2025-02-12,Ritesh Desai,Coimbatore,Tamil Nadu,Sports,Yoga Mat,2,539.0,0.15,Net Banking,Delivered,3
+ORD-105156,2025-03-15,Deepak Nair,Bengaluru,Karnataka,Electronics,Power Bank 10000mAh,1,999.0,0.1,,Delivered,3
+ORD-104757,2025-02-21,Gauri Rao,Mumbai,Maharashtra,Fashion,Denim Jeans,1,1199.0,0.1,UPI,Delivered,5
+ORD-104331,,Harsh Chauhan,Indore,Madhya Pradesh,Electronics,Bluetooth Speaker,2,1799.0,0.0,Card,Cancelled,
+ORD-107447,,Radhika Nair,Bengaluru,Karnataka,Fashion,Cotton Kurta,1,799.0,0.2,UPI,Delivered,5
+ORD-105672,2025-03-25,Chetan Bansal,Jaipur,Rajasthan,Electronics,Wireless Earbuds,3,1299.0,,Cash on Delivery,Delivered,5
+ORD-105982,,Arnav Khan,Chandigarh,Chandigarh,Electronics,Laptop Stand,3,899.0,0.05,Cash on Delivery,Delivered,5
+ORD-105556,2025-06-02,Naveen Chatterjee,Bengaluru,Karnataka,Sports,Badminton Racket,1,899.0,0.0,Cash on Delivery,Returned,1
+ORD-107603,,Pallavi Sharma,Bengaluru,Karnataka,Sports,Cricket Bat,1,1299.0,0.0,Cash on Delivery,Delivered,
+ORD-104623,,Ishita Saxena,Hyderabad,Telangana,Electronics,Bluetooth Speaker,2,1799.0,0.0,Card,Delivered,5
+ORD-106254,,Arjun Jain,Ahmedabad,Gujarat,Beauty,Hair Oil,1,224.0,0.0,UPI,Delivered,4
+ORD-104339,,Aditya Kapoor,Thiruvananthapuram,Kerala,Beauty,Face Wash,4,199.0,0.0,Card,Delivered,
+ORD-106803,,Uma Agarwal,Mumbai,Maharashtra,Electronics,Laptop Stand,5,854.0,0.05,Card,Delivered,4
+ORD-106217,,Arjun Pillai,Jaipur,Rajasthan,Beauty,Lip Balm,1,149.0,0.1,Card,Delivered,5
+ORD-106098,,Farhan Das,Hyderabad,Telangana,Electronics,Wireless Earbuds,2,1299.0,0.25,Card,Delivered,4
+ORD-105066,,Mohit Bhat,Mumbai,Maharashtra,Electronics,Smart Watch,2,2499.0,0.2,UPI,Delivered,
+ORD-104328,,Harini Agarwal,Mumbai,Maharashtra,Fashion,Running Shoes,2,1899.0,0.2,Cash on Delivery,Delivered,5
+ORD-106835,2025-06-07,Kunal Khan,Gurugram,Haryana,Electronics,Wireless Earbuds,1,1169.0,0.0,UPI,Delivered,
+ORD-105796,,Amit Shah,Chennai,Tamil Nadu,Beauty,Lip Balm,3,149.0,0.25,Cash on Delivery,Delivered,2
+ORD-105190,,Sanjay Jain,Hyderabad,Telangana,Fashion,Running Shoes,4,1899.0,0.05,,Delivered,4
+ORD-105513,,Deepak Chatterjee,Mumbai,Maharashtra,Fashion,Cotton Kurta,1,719.0,0.25,Cash on Delivery,Delivered,5
+ORD-105535,,Jaya Thomas,Lucknow,Uttar Pradesh,Electronics,Wireless Earbuds,5,1299.0,0.0,Card,Delivered,1
+ORD-106951,,Mehak Das,Lucknow,Uttar Pradesh,Fashion,Cotton T-shirt,1,399.0,,Card,Returned,
+ORD-105454,2025-05-19,Rohan Jain,Coimbatore,Tamil Nadu,Fashion,Cotton Kurta,2,719.0,0.05,Card,Delivered,3
+ORD-104153,,Zoya Mishra,Chennai,Tamil Nadu,Electronics,USB-C Cable,5,299.0,0.1,UPI,Delivered,4
+ORD-106378,,Jaya Banerjee,Bengaluru,Karnataka,Books,Story Book Set,1,699.0,0.25,UPI,Delivered,3
+ORD-105928,,Zoya Chauhan,Pune,Maharashtra,Fashion,Cotton Saree,1,1424.0,0.0,Net Banking,Delivered,5
+ORD-107397,,Arnav Menon,,West Bengal,Beauty,Hair Oil,4,249.0,,Card,In Transit,
+ORD-104204,,Varun Yadav,Chandigarh,Chandigarh,Books,Exam Guide,5,549.0,0.05,UPI,Delivered,5
+ORD-106784,,Radhika Kapoor,Chandigarh,Chandigarh,Fashion,Cotton Kurta,4,799.0,,UPI,Delivered,4
+ORD-105133,,Aanya Singh,Mumbai,Maharashtra,Fashion,Cotton T-shirt,1,399.0,0.0,UPI,Returned,
+ORD-107271,,Ananya Fernandes,Gurugram,Haryana,Beauty,Sunscreen SPF 50,1,349.0,0.15,Net Banking,Delivered,
+ORD-104453,,Ishita Shah,Mumbai,Maharashtra,Electronics,Bluetooth Speaker,1,1709.0,0.15,Cash on Delivery,Delivered,
+ORD-107348,,Radhika Menon,Chennai,Tamil Nadu,Fashion,Cotton Kurta,2,799.0,0.15,UPI,Delivered,1
+ORD-106339,,Aarav Khan,Kolkata,West Bengal,Fashion,Running Shoes,1,1899.0,,Cash on Delivery,Delivered,5
+ORD-107106,,Gaurav Das,Delhi,Delhi,Home & Kitchen,Pressure Cooker 3L,4,1599.0,0.15,UPI,Cancelled,
+ORD-105248,,Arjun Agarwal,Lucknow,Uttar Pradesh,Home & Kitchen,LED Desk Lamp,5,749.0,0.15,UPI,Cancelled,
+ORD-104919,,Simran Yadav,Kolkata,West Bengal,Home & Kitchen,Non-stick Tawa,2,699.0,0.25,Cash on Delivery,Delivered,5
+ORD-106860,,Aditya Bansal,Lucknow,Uttar Pradesh,Electronics,Power Bank 10000mAh,1,999.0,0.0,UPI,Delivered,5
+ORD-105590,,Gaurav Das,Hyderabad,Telangana,Electronics,Wireless Earbuds,1,1299.0,0.1,Cash on Delivery,Cancelled,
+ORD-104083,,Nandini Gupta,Pune,Maharashtra,Electronics,USB-C Cable,2,299.0,0.1,UPI,Delivered,5
+ORD-106110,,Sana Mishra,Mumbai,Maharashtra,Sports,Cricket Bat,1,1299.0,0.1,Cash on Delivery,Delivered,5
+ORD-104856,,Vivek Sharma,Bengaluru,Karnataka,Home & Kitchen,Non-stick Tawa,1,699.0,0.1,UPI,Delivered,3
+ORD-107587,,Jatin Joshi,Chennai,Tamil Nadu,Fashion,Cotton Kurta,2,719.0,0.0,Cash on Delivery,Delivered,4
+ORD-106678,,Mohit Naidu,Gurugram,Haryana,Books,Story Book Set,1,699.0,0.0,UPI,Delivered,3
+ORD-104386,,Kabir Hegde,Mumbai,Maharashtra,Home & Kitchen,Non-stick Tawa,5,699.0,0.0,UPI,Delivered,
+ORD-105480,,Sana Singh,Chennai,Tamil Nadu,Fashion,Cotton Kurta,1,799.0,0.2,Cash on Delivery,Delivered,1
+ORD-106840,,Aditi Chatterjee,Delhi,Delhi,Fashion,Running Shoes,2,1804.0,0.15,UPI,Returned,4
+ORD-104950,2025-01-27,Harsh Saxena,Pune,Maharashtra,Home & Kitchen,LED Desk Lamp,2,749.0,0.0,UPI,Delivered,4
+ORD-104138,,Jaya Gill,Indore,Madhya Pradesh,Sports,Yoga Mat,1,599.0,0.0,Card,Returned,1
+ORD-105387,,Divya Thomas,Mumbai,Maharashtra,Fashion,Cotton Kurta,1,799.0,0.0,UPI,In Transit,
+ORD-106575,,Jatin Kulkarni,Gurugram,Haryana,Fashion,Cotton Kurta,2,799.0,0.15,UPI,Delivered,3
+ORD-105231,,Siddharth Fernandes,Jaipur,Rajasthan,Electronics,Smart Watch,5,2499.0,0.15,,Cancelled,
+ORD-106454,,Tanvi Sinha,Ahmedabad,Gujarat,Electronics,Power Bank 10000mAh,1,999.0,0.1,Cash on Delivery,Delivered,4
+ORD-105930,,Vivek Verma,Ahmedabad,Gujarat,Fashion,Cotton Saree,3,1499.0,0.0,Cash on Delivery,Delivered,4
+ORD-106351,2025-09-30,Pallavi Kapoor,Hyderabad,Telangana,Electronics,Bluetooth Speaker,5,1709.0,0.0,,Returned,3
+ORD-106149,,Anjali Das,Bengaluru,Karnataka,Fashion,Cotton Kurta,5,719.0,0.15,UPI,Delivered,5
+ORD-106985,,Naveen Patel,Bengaluru,Karnataka,Fashion,Running Shoes,2,1899.0,0.1,Cash on Delivery,Returned,2
+ORD-107054,,Manish Jain,Pune,Maharashtra,Electronics,USB-C Cable,2,284.0,0.1,UPI,Delivered,4
+ORD-105363,,Imran Joshi,Pune,Maharashtra,Electronics,Smart Watch,2,2249.0,0.0,Net Banking,Delivered,5
+ORD-105518,,Zoya Reddy,Pune,Maharashtra,Fashion,Running Shoes,1,1899.0,0.1,Card,Delivered,4
+ORD-107202,2025-03-24,Suresh Rao,Lucknow,Uttar Pradesh,Beauty,Sunscreen SPF 50,4,332.0,0.0,Net Banking,Delivered,5
+ORD-104926,,Aanya Kulkarni,Chennai,Tamil Nadu,Books,Notebook Pack of 6,4,249.0,0.1,Cash on Delivery,Delivered,4
+ORD-105968,,Aanya Iyer,Hyderabad,Telangana,Electronics,Bluetooth Speaker,1,1799.0,0.0,UPI,Delivered,3
+ORD-107438,,Lakshmi Banerjee,Indore,Madhya Pradesh,Books,Exam Guide,3,549.0,0.1,Card,Delivered,4
+ORD-104759,,Deepa Hegde,Mysuru,Karnataka,Sports,Badminton Racket,4,809.0,0.1,Card,Delivered,5
+ORD-105419,,Bharat Khan,Bengaluru,Karnataka,Electronics,Power Bank 10000mAh,3,999.0,0.2,Net Banking,Delivered,2
+ORD-107037,,Imran Chauhan,Bengaluru,Karnataka,Sports,Yoga Mat,1,599.0,0.25,UPI,Delivered,4
+ORD-105947,2025-10-12,Shreya Desai,Kolkata,West Bengal,Beauty,Lip Balm,1,149.0,0.15,UPI,Delivered,2
+ORD-106256,,Bharat Joshi,Bengaluru,Karnataka,Fashion,Running Shoes,1,1899.0,0.2,UPI,Delivered,5
+ORD-105168,2025-08-04,Rohan Verma,Delhi,Delhi,Beauty,Sunscreen SPF 50,1,349.0,0.0,UPI,Delivered,5
+ORD-106167,2025-04-21,Aanya Kulkarni,Gurugram,Haryana,Home & Kitchen,Non-stick Tawa,2,629.0,0.25,Cash on Delivery,Delivered,4
+ORD-105593,2025-01-15,Farah Pillai,Hyderabad,Telangana,Books,Notebook Pack of 6,3,249.0,0.0,UPI,Delivered,4
+ORD-104954,,Vikram Thomas,Kolkata,West Bengal,Electronics,Power Bank 10000mAh,3,999.0,0.0,UPI,Delivered,4
+ORD-104616,,Keerthi Patel,Bengaluru,Karnataka,Electronics,Power Bank 10000mAh,2,999.0,0.05,Cash on Delivery,Delivered,3
+ORD-104661,,Priya Chauhan,Chennai,Tamil Nadu,Home & Kitchen,Non-stick Tawa,3,699.0,0.0,UPI,Delivered,5
+ORD-105975,,Gaurav Thomas,Ahmedabad,Gujarat,Home & Kitchen,Double Bedsheet,5,899.0,0.15,Card,Delivered,
+ORD-104303,,Uma Pillai,Hyderabad,Telangana,Books,Notebook Pack of 6,4,249.0,0.2,Cash on Delivery,Delivered,5
+ORD-105954,,Priya Kapoor,Bengaluru,Karnataka,Sports,Badminton Racket,1,899.0,0.0,UPI,Delivered,5
+ORD-104180,2025-11-07,Pallavi Kapoor,Nagpur,Maharashtra,Electronics,USB-C Cable,5,299.0,0.0,Card,In Transit,
+ORD-104788,,Kabir Sharma,Delhi,Delhi,Fashion,Cotton T-shirt,1,399.0,0.0,UPI,Delivered,4
+ORD-105996,,Varun Bansal,Chennai,Tamil Nadu,Fashion,Cotton T-shirt,2,399.0,0.25,UPI,Delivered,
+ORD-106161,2025-06-08,Pooja Das,Mumbai,Maharashtra,Home & Kitchen,Non-stick Tawa,1,699.0,0.0,UPI,In Transit,
+ORD-107342,,Vikram Chatterjee,Chandigarh,Chandigarh,Books,Exam Guide,3,549.0,0.25,UPI,Delivered,2
+ORD-104612,,Ananya Gupta,Delhi,Delhi,Home & Kitchen,Pressure Cooker 3L,2,1599.0,0.0,Cash on Delivery,Delivered,5
+ORD-107504,,Naina Saxena,Bengaluru,Karnataka,Fashion,Cotton T-shirt,1,399.0,0.15,Cash on Delivery,Returned,5
+ORD-106488,,Kavya Agarwal,Mumbai,Maharashtra,Electronics,Laptop Stand,2,899.0,0.0,Card,Delivered,3
+ORD-107352,2025-02-24,Abhishek Menon,Bengaluru,Karnataka,Home & Kitchen,Non-stick Tawa,1,699.0,0.0,UPI,Delivered,4
+ORD-105084,2025-01-10,Shreya Saxena,Hyderabad,Telangana,Electronics,Power Bank 10000mAh,4,999.0,0.1,Cash on Delivery,Delivered,
+ORD-104042,,Chitra Nair,Bengaluru,Karnataka,Fashion,Cotton Saree,1,1499.0,0.15,Cash on Delivery,Delivered,5
+ORD-104842,,Sanjay Kumar,Hyderabad,Telangana,Home & Kitchen,Double Bedsheet,2,899.0,0.15,UPI,Delivered,
+ORD-107340,,Priya Menon,Bengaluru,Karnataka,Sports,Badminton Racket,1,899.0,0.15,UPI,Delivered,5
+ORD-106002,,Shreya Desai,Pune,Maharashtra,Fashion,Denim Jeans,1,1199.0,0.0,Card,Delivered,3
+ORD-107181,2025-02-24,Chetan Jain,Bengaluru,Karnataka,Fashion,Running Shoes,4,1899.0,0.05,Card,Delivered,4
+ORD-106038,,Mohit Hegde,Mumbai,Maharashtra,Sports,Cricket Bat,2,749.0,0.25,UPI,Delivered,4
+ORD-104834,,Tarun Naidu,Mumbai,Maharashtra,Electronics,Laptop Stand,5,899.0,,UPI,Delivered,4
+ORD-105501,2025-05-15,Pranav Thomas,Delhi,Delhi,Books,Story Book Set,1,629.0,0.05,Net Banking,Delivered,5
+ORD-105540,2025-02-12,Shreya Saxena,Ahmedabad,Gujarat,Electronics,USB-C Cable,2,299.0,0.25,UPI,Delivered,4
+ORD-107583,,Anjali Verma,Pune,Maharashtra,Home & Kitchen,Double Bedsheet,1,899.0,0.1,UPI,Delivered,5
+ORD-107081,,Varun Yadav,Kochi,Kerala,Sports,Badminton Racket,1,899.0,0.0,UPI,In Transit,
+ORD-104027,,Gaurav Yadav,Ahmedabad,Gujarat,Fashion,Denim Jeans,2,1199.0,0.25,Card,Delivered,4
+ORD-106719,,Anjali Reddy,Pune,Maharashtra,Electronics,Bluetooth Speaker,2,749.0,0.0,UPI,In Transit,
+ORD-104159,,Ananya Iyer,Coimbatore,Tamil Nadu,Home & Kitchen,Pressure Cooker 3L,3,1439.0,0.25,UPI,Delivered,1
+ORD-105053,,Pallavi Khan,Hyderabad,Telangana,Home & Kitchen,Double Bedsheet,5,899.0,0.0,Cash on Delivery,Delivered,3
+ORD-104648,2025-06-09,Farhan Chatterjee,Bengaluru,Karnataka,Home & Kitchen,Non-stick Tawa,1,699.0,0.0,Cash on Delivery,Delivered,3
+ORD-106083,,Ishita Menon,Bhubaneswar,Odisha,Electronics,Wireless Earbuds,1,1299.0,,UPI,Delivered,
+ORD-105399,,Naveen Nair,Delhi,Delhi,Electronics,USB-C Cable,4,299.0,0.1,UPI,Delivered,5
+ORD-104122,2025-08-27,Siddharth Kulkarni,Hyderabad,Telangana,Home & Kitchen,Pressure Cooker 3L,4,1599.0,0.0,Card,Delivered,5
+ORD-104518,,Kunal Jain,Bengaluru,Karnataka,Beauty,Sunscreen SPF 50,2,349.0,0.1,UPI,Delivered,4
+ORD-105856,,Sneha Gill,Hyderabad,Telangana,Electronics,Laptop Stand,3,899.0,0.1,Card,Delivered,3
+ORD-105476,,Jatin Kumar,Ahmedabad,Gujarat,Fashion,Cotton Kurta,1,799.0,0.05,Cash on Delivery,Delivered,4
+ORD-104251,,Rahul Bhat,Chennai,Tamil Nadu,Beauty,Face Wash,1,199.0,0.1,Card,Delivered,
+ORD-104817,,Gauri Gupta,Chandigarh,Chandigarh,Home & Kitchen,Steel Water Bottle,2,449.0,0.1,UPI,Delivered,5
+ORD-106711,,Sanjay Sinha,Hyderabad,Telangana,Books,Paperback Novel,5,299.0,0.0,Cash on Delivery,Delivered,3
+ORD-106901,,Divya Hegde,Coimbatore,Tamil Nadu,Sports,Yoga Mat,1,599.0,0.25,UPI,Delivered,
+ORD-106641,,Vikram Agarwal,Chennai,Tamil Nadu,Books,Exam Guide,2,522.0,0.15,Net Banking,Delivered,3
+ORD-105762,,Karan Sharma,Bengaluru,Karnataka,Electronics,USB-C Cable,2,284.0,0.25,Card,In Transit,
+ORD-107403,,Deepa Verma,Bengaluru,Karnataka,Books,Exam Guide,2,549.0,0.0,UPI,Delivered,4
+ORD-104567,,Naveen Reddy,Mysuru,Karnataka,Books,Exam Guide,1,549.0,0.2,UPI,Delivered,5
+ORD-107488,,Kunal Chauhan,Hyderabad,Telangana,Books,Notebook Pack of 6,4,249.0,0.05,UPI,Delivered,3
+ORD-106436,,Arjun Sinha,Vadodara,Gujarat,Electronics,Smart Watch,1,2499.0,0.1,UPI,Delivered,4
+ORD-107425,,Arnav Saxena,Delhi,Delhi,Electronics,USB-C Cable,5,299.0,0.2,UPI,Delivered,3
+ORD-107522,,Simran Bansal,Pune,Maharashtra,Fashion,Denim Jeans,1,1199.0,0.1,UPI,Delivered,5
+ORD-105226,,Simran Shah,Pune,Maharashtra,Home & Kitchen,Steel Water Bottle,2,449.0,0.0,Card,Returned,
+ORD-104375,2025-11-02,Jatin Desai,Hyderabad,Telangana,Fashion,Cotton Saree,2,1349.0,0.0,Card,Delivered,5
+ORD-104163,2025-10-17,Varun Gill,Mumbai,Maharashtra,Electronics,Power Bank 10000mAh,2,999.0,0.2,Card,Returned,1
+ORD-105401,,Chetan Nair,Bhubaneswar,Odisha,Beauty,Sunscreen SPF 50,2,349.0,0.0,Card,Returned,3
+ORD-107482,,Swati Kulkarni,Delhi,Delhi,Beauty,Sunscreen SPF 50,2,349.0,0.25,Cash on Delivery,Delivered,4
+ORD-106413,,Vaishnavi Banerjee,Delhi,Delhi,Electronics,Smart Watch,1,2499.0,0.15,UPI,Delivered,5
+ORD-105192,2025-07-26,Kavya Bansal,Gurugram,Haryana,Home & Kitchen,LED Desk Lamp,1,749.0,0.0,UPI,Delivered,4
+ORD-107072,2025-11-23,Mehak Agarwal,Gurugram,Haryana,Beauty,Sunscreen SPF 50,2,749.0,0.05,Cash on Delivery,Delivered,3
+ORD-105810,,Nikhil Mishra,Gurugram,Haryana,Books,Notebook Pack of 6,5,249.0,0.0,UPI,Delivered,2
+ORD-104292,2025-04-02,Imran Iyer,Kolkata,West Bengal,Sports,Badminton Racket,1,899.0,0.25,UPI,Delivered,
+ORD-106685,,Meera Khan,Mumbai,Maharashtra,Beauty,Hair Oil,1,224.0,0.0,UPI,Delivered,1
+ORD-104685,,Mehak Kulkarni,Mumbai,Maharashtra,Fashion,Cotton Kurta,5,799.0,0.0,UPI,Delivered,4
+ORD-106229,2025-09-21,Chitra Gupta,Kochi,Kerala,Fashion,Denim Jeans,1,1199.0,0.0,Card,Delivered,4
+ORD-105610,,Aditya Rao,Thiruvananthapuram,Kerala,Fashion,Denim Jeans,1,1199.0,0.0,UPI,Delivered,3
+ORD-105715,,Mohit Sharma,Bengaluru,Karnataka,Beauty,Face Wash,1,189.0,0.15,Card,Delivered,5
+ORD-105010,,Priya Jain,Kochi,Kerala,Fashion,Cotton Saree,1,1499.0,0.0,UPI,Delivered,3
+ORD-104036,2025-05-13,Jatin Nair,Bengaluru,Karnataka,Beauty,Sunscreen SPF 50,1,349.0,0.15,Cash on Delivery,Delivered,5
+ORD-107493,,Lakshmi Gupta,Pune,Maharashtra,Electronics,Laptop Stand,1,899.0,0.05,Net Banking,Delivered,3
+ORD-105278,,Vivek Mishra,Pune,Maharashtra,Books,Notebook Pack of 6,1,249.0,0.1,Card,Delivered,5
+ORD-104511,,Naveen Reddy,Lucknow,Uttar Pradesh,Beauty,Sunscreen SPF 50,1,349.0,0.05,UPI,Delivered,2
+ORD-105622,,Chitra Mishra,Thiruvananthapuram,Kerala,Home & Kitchen,Steel Water Bottle,1,449.0,0.2,Card,Delivered,4
+ORD-104144,,Tarun Singh,Hyderabad,Telangana,Electronics,Bluetooth Speaker,2,1799.0,0.1,Card,Delivered,5
+ORD-104040,,Nikhil Sinha,Gurugram,Haryana,Electronics,USB-C Cable,3,299.0,0.05,UPI,Delivered,4
+ORD-107436,,Pooja Joshi,Ahmedabad,Gujarat,Home & Kitchen,LED Desk Lamp,3,674.0,0.0,Card,Cancelled,
+ORD-107266,2025-11-23,Mohit Kumar,Pune,Maharashtra,Books,Story Book Set,1,699.0,0.1,UPI,Delivered,4
+ORD-106806,2025-12-29,Deepa Chauhan,Lucknow,Uttar Pradesh,Electronics,Laptop Stand,2,899.0,0.2,Card,Delivered,
+ORD-105819,,Sneha Nair,Mumbai,Maharashtra,Books,Notebook Pack of 6,1,249.0,0.25,Net Banking,In Transit,
+ORD-104061,,Simran Pillai,Gurugram,Haryana,Home & Kitchen,Pressure Cooker 3L,1,1599.0,0.05,UPI,Delivered,1
+ORD-104674,2025-01-15,Gaurav Nair,Chennai,Tamil Nadu,Home & Kitchen,Double Bedsheet,5,899.0,0.1,UPI,Delivered,
+ORD-105335,,Rahul Kumar,Gurugram,Haryana,Electronics,Wireless Earbuds,1,1299.0,0.15,Cash on Delivery,Delivered,
+ORD-105496,,Simran Nair,Chennai,Tamil Nadu,Electronics,Smart Watch,1,2499.0,0.05,Cash on Delivery,Delivered,4
+ORD-107355,,Zoya Gupta,Kochi,Kerala,Fashion,Denim Jeans,1,1079.0,0.05,UPI,Cancelled,
+ORD-107239,,Lakshmi Jain,Bengaluru,Karnataka,Electronics,USB-C Cable,2,299.0,0.0,UPI,Delivered,4
+ORD-105372,,Aarav Chatterjee,Coimbatore,Tamil Nadu,Electronics,USB-C Cable,2,299.0,0.0,UPI,Delivered,4
+ORD-106100,,Vaishnavi Saxena,Bengaluru,Karnataka,Electronics,Bluetooth Speaker,1,1799.0,0.0,,In Transit,
+ORD-106312,,Swati Das,Delhi,Delhi,Beauty,Sunscreen SPF 50,1,349.0,0.0,UPI,Delivered,
+ORD-107046,,Radhika Bansal,Nagpur,Maharashtra,Electronics,Laptop Stand,1,809.0,0.25,UPI,Delivered,4
+ORD-104867,,Harsh Menon,Pune,Maharashtra,Fashion,Cotton Kurta,5,799.0,0.0,UPI,Delivered,5
+ORD-107387,2025-04-12,Pooja Hegde,Ahmedabad,Gujarat,Electronics,Smart Watch,5,2499.0,0.0,Card,Delivered,1
+ORD-104052,,Gauri Bhat,Lucknow,Uttar Pradesh,Electronics,Bluetooth Speaker,5,1619.0,,Card,Delivered,3
+ORD-107125,,Aditya Chatterjee,Delhi,Delhi,Electronics,Bluetooth Speaker,5,1799.0,0.0,Cash on Delivery,Delivered,5
+ORD-105439,,Yash Reddy,Lucknow,Uttar Pradesh,Beauty,Hair Oil,2,249.0,0.0,Card,Delivered,5
+ORD-105236,2025-03-02,Zoya Gill,Delhi,Delhi,Sports,Yoga Mat,1,599.0,0.0,UPI,Returned,3
+ORD-105675,,Farhan Sinha,Gurugram,Haryana,Books,Paperback Novel,1,299.0,0.0,Cash on Delivery,Delivered,4
+ORD-106566,,Chitra Hegde,Kolkata,West Bengal,Fashion,Denim Jeans,2,1199.0,0.0,Cash on Delivery,Returned,2
+ORD-105355,2025-09-22,Anjali Gupta,Gurugram,Haryana,Fashion,Cotton Kurta,1,719.0,0.15,Cash on Delivery,Delivered,
+ORD-104345,,Lakshmi Saxena,Kolkata,West Bengal,Sports,Skipping Rope,1,179.0,0.2,Cash on Delivery,Delivered,3
+ORD-107458,,Deepak Banerjee,Mumbai,Maharashtra,Sports,Yoga Mat,3,599.0,0.15,Card,Delivered,5
+ORD-105668,,Harini Fernandes,Bengaluru,Karnataka,Fashion,Running Shoes,4,1709.0,0.15,UPI,Delivered,5
+ORD-107188,2025-04-30,Aarav Das,Gurugram,Haryana,Books,Exam Guide,4,549.0,0.05,UPI,Delivered,
+ORD-105074,2025-04-27,Siddharth Shah,Mumbai,Maharashtra,Electronics,Wireless Earbuds,1,1169.0,,Card,Delivered,5
+ORD-104471,2025-02-06,Anjali Jain,Vadodara,Gujarat,Home & Kitchen,Pressure Cooker 3L,3,1519.0,0.05,Card,Delivered,4
+ORD-104850,,Aarav Kulkarni,Kochi,Kerala,Home & Kitchen,Double Bedsheet,1,899.0,0.2,UPI,Delivered,2
+ORD-105706,,Chitra Shah,Mumbai,Maharashtra,Electronics,USB-C Cable,1,299.0,0.0,Net Banking,Delivered,
+ORD-104420,,Mehak Joshi,Delhi,Delhi,Fashion,Cotton Kurta,1,799.0,0.0,UPI,Cancelled,
+ORD-106778,,Sana Shah,Chandigarh,Chandigarh,Electronics,Bluetooth Speaker,1,1799.0,0.1,UPI,Delivered,1
+ORD-106721,2025-04-13,Kavya Pillai,Gurugram,Haryana,Fashion,Cotton Saree,5,1424.0,0.1,UPI,Delivered,5
+ORD-106448,,Anjali Banerjee,Gurugram,Haryana,Fashion,Denim Jeans,1,1199.0,0.0,UPI,Delivered,3
+ORD-105294,,Farhan Patel,Vadodara,Gujarat,Fashion,Cotton Saree,1,1499.0,0.1,Card,Returned,3
+ORD-106904,,Pooja Kulkarni,Delhi,Delhi,Fashion,Denim Jeans,5,1199.0,0.0,Card,Returned,2
+ORD-105771,,Chetan Kulkarni,Mysuru,Karnataka,Beauty,Face Wash,1,199.0,0.1,Cash on Delivery,Delivered,5
+ORD-106655,,Gauri Shah,Pune,Maharashtra,Sports,Badminton Racket,2,899.0,0.1,Cash on Delivery,Delivered,2
+ORD-107471,,Tanvi Chauhan,Mumbai,Maharashtra,Electronics,Power Bank 10000mAh,1,949.0,0.0,UPI,Delivered,5
+ORD-104493,2025-09-22,Farhan Sinha,Delhi,Delhi,Fashion,Cotton T-shirt,2,379.0,0.15,UPI,Delivered,3
+ORD-105197,,Siddharth Bhat,Nagpur,Maharashtra,Books,Notebook Pack of 6,1,249.0,0.1,UPI,Delivered,
+ORD-104325,,Kunal Kulkarni,Hyderabad,Telangana,Electronics,Power Bank 10000mAh,1,949.0,0.25,UPI,Delivered,5
+ORD-106195,2025-12-06,Chetan Bansal,Jaipur,Rajasthan,Sports,Cricket Bat,4,1299.0,0.1,Card,Returned,
+ORD-104789,,Kabir Desai,Delhi,Delhi,Sports,Cricket Bat,1,1169.0,0.1,Cash on Delivery,Delivered,
+ORD-107252,,Gaurav Mishra,Nagpur,Maharashtra,Electronics,Laptop Stand,5,899.0,0.0,UPI,Delivered,5
+ORD-104298,2025-09-26,Ishita Gill,Kolkata,West Bengal,Beauty,Sunscreen SPF 50,3,314.0,0.0,UPI,Delivered,5
+ORD-107214,,Ritesh Saxena,Jaipur,Rajasthan,Home & Kitchen,LED Desk Lamp,3,749.0,0.0,Card,Delivered,3
+ORD-105833,,Meera Chauhan,Indore,Madhya Pradesh,Fashion,Cotton Saree,1,1499.0,0.05,UPI,Delivered,5
+ORD-106307,,Simran Bansal,Delhi,Delhi,Fashion,Running Shoes,2,1709.0,0.0,Card,Delivered,3
+ORD-105116,,Varun Sinha,Lucknow,Uttar Pradesh,Fashion,Cotton Saree,2,1499.0,0.2,Card,Delivered,2
+ORD-106916,2025-08-19,Harini Kulkarni,Bengaluru,Karnataka,Fashion,Cotton T-shirt,2,399.0,0.15,UPI,Returned,
+ORD-106606,,Swati Singh,Delhi,Delhi,Fashion,Running Shoes,1,1899.0,0.0,,Delivered,
+ORD-106417,,Farah Kumar,Hyderabad,Telangana,Electronics,USB-C Cable,2,299.0,0.15,UPI,Delivered,5
+ORD-106281,,Nandini Pillai,Mumbai,Maharashtra,Home & Kitchen,Steel Water Bottle,2,449.0,0.0,UPI,Delivered,5
+ORD-106125,,Manish Bansal,Bengaluru,Karnataka,Home & Kitchen,LED Desk Lamp,1,712.0,0.1,UPI,Delivered,5
+ORD-106477,,Abhishek Gill,Chennai,Tamil Nadu,Sports,Cricket Bat,1,1299.0,0.0,Card,Delivered,4
+ORD-105986,,Farhan Jain,Lucknow,Uttar Pradesh,Home & Kitchen,Double Bedsheet,1,899.0,0.15,UPI,Delivered,
+ORD-107070,2025-05-20,Lakshmi Saxena,Bengaluru,Karnataka,Sports,Badminton Racket,2,899.0,0.15,UPI,Delivered,2
+ORD-106824,,Pranav Naidu,Ahmedabad,Gujarat,Home & Kitchen,Non-stick Tawa,4,699.0,0.0,UPI,Delivered,2
+ORD-105966,,Deepa Bansal,Mumbai,Maharashtra,Home & Kitchen,LED Desk Lamp,5,749.0,0.05,Card,Delivered,4
+ORD-105338,2025-05-11,Dhruv Gupta,Hyderabad,Telangana,Fashion,Cotton Saree,1,1499.0,0.2,UPI,Delivered,3
+ORD-104069,2025-11-17,Zoya Bhat,Mumbai,Maharashtra,Beauty,Face Wash,1,199.0,0.05,Cash on Delivery,In Transit,
+ORD-106113,2025-02-13,Farhan Bansal,Kolkata,West Bengal,Books,Paperback Novel,4,299.0,0.2,UPI,Delivered,
+ORD-106649,2025-11-18,Pranav Das,Thiruvananthapuram,Kerala,Electronics,Power Bank 10000mAh,2,999.0,0.15,UPI,Delivered,5
+ORD-106031,2025-04-10,Rohan Thomas,Delhi,Delhi,Fashion,Running Shoes,5,1899.0,0.15,UPI,In Transit,
+ORD-106762,,Suresh Sinha,Bhubaneswar,Odisha,Fashion,Running Shoes,2,1899.0,0.0,UPI,Delivered,3
+ORD-106885,,Pallavi Bansal,Indore,Madhya Pradesh,Sports,Yoga Mat,4,599.0,0.2,UPI,Delivered,5
+ORD-106430,,Amit Gupta,Ahmedabad,Gujarat,Sports,Cricket Bat,2,1299.0,0.0,UPI,Delivered,4
+ORD-106332,2025-12-22,Chetan Sinha,Delhi,Delhi,Beauty,Face Wash,4,189.0,,UPI,Delivered,4
+ORD-105708,,Priya Gill,Chennai,Tamil Nadu,Electronics,Wireless Earbuds,1,1299.0,0.2,Card,Returned,1
+ORD-104977,,Pooja Kapoor,Chennai,Tamil Nadu,Electronics,Power Bank 10000mAh,1,999.0,0.05,Card,Delivered,5
+ORD-104369,,Zoya Verma,Ahmedabad,Gujarat,Electronics,Bluetooth Speaker,3,1619.0,0.2,Card,Delivered,3
+ORD-106241,,Ishita Das,Kolkata,West Bengal,Sports,Cricket Bat,5,1169.0,0.0,UPI,Delivered,5
+ORD-106515,2025-02-18,Mohit Shah,Coimbatore,Tamil Nadu,Fashion,Cotton T-shirt,2,399.0,,UPI,Delivered,4
+ORD-107218,,Deepa Kulkarni,Bengaluru,Karnataka,Electronics,Bluetooth Speaker,5,1799.0,0.0,UPI,Returned,5
+ORD-106021,,Bhavna Sinha,Delhi,Delhi,Electronics,Power Bank 10000mAh,1,999.0,0.1,UPI,Delivered,4
+ORD-105828,,Sana Das,Delhi,Delhi,Fashion,Cotton T-shirt,1,399.0,0.05,Cash on Delivery,Delivered,
+ORD-105900,,Aanya Shah,Hyderabad,Telangana,Electronics,Laptop Stand,4,899.0,0.05,UPI,Delivered,3
+ORD-106659,,Bharat Kapoor,Thiruvananthapuram,Kerala,Books,Story Book Set,4,699.0,0.1,UPI,Delivered,5
+ORD-104693,,Nikhil Sinha,Bengaluru,Karnataka,Home & Kitchen,LED Desk Lamp,2,749.0,0.05,UPI,Delivered,4
+ORD-104442,,Yash Iyer,Chennai,Tamil Nadu,Fashion,Cotton T-shirt,4,749.0,0.15,UPI,Delivered,
+ORD-104501,,Uma Gill,Kolkata,West Bengal,Sports,Cricket Bat,1,1299.0,0.1,Card,Delivered,5
+ORD-106600,2025-01-14,Mohit Patel,Mumbai,Maharashtra,Sports,Skipping Rope,4,189.0,0.0,UPI,Delivered,
+ORD-104211,,Tarun Naidu,Lucknow,Uttar Pradesh,Home & Kitchen,Non-stick Tawa,5,664.0,0.1,UPI,Delivered,5
+ORD-106745,,Lakshmi Verma,Kochi,Kerala,Beauty,Lip Balm,1,149.0,0.2,Cash on Delivery,Delivered,5
+ORD-105566,2025-10-31,Shreya Jain,Mysuru,Karnataka,Fashion,Cotton Saree,1,1499.0,0.1,UPI,Delivered,
+ORD-104515,,Chitra Desai,Mysuru,Karnataka,Home & Kitchen,LED Desk Lamp,1,749.0,0.0,Card,Delivered,3
+ORD-104980,2025-12-29,Deepak Saxena,Mumbai,Maharashtra,Electronics,USB-C Cable,2,269.0,0.0,Net Banking,Delivered,5
+ORD-104505,2025-01-05,Shreya Patel,Indore,Madhya Pradesh,Fashion,Cotton Kurta,4,799.0,0.1,UPI,Delivered,1
+ORD-104792,,Riya Chatterjee,Pune,Maharashtra,Sports,Skipping Rope,3,179.0,0.2,UPI,Delivered,4
+ORD-105991,,Jatin Khan,Hyderabad,Telangana,Books,Exam Guide,5,549.0,0.1,UPI,Delivered,2
+ORD-106252,,Abhishek Kumar,Gurugram,Haryana,Beauty,Lip Balm,1,149.0,0.0,UPI,Delivered,
+ORD-104916,,Dhruv Nair,Gurugram,Haryana,Books,Story Book Set,1,699.0,0.05,Card,Delivered,4
+ORD-107330,2025-01-09,Nikhil Singh,Hyderabad,Telangana,Sports,Cricket Bat,5,1169.0,0.0,,Delivered,4
+ORD-106630,,Ananya Hegde,Chandigarh,Chandigarh,Books,Exam Guide,1,549.0,0.1,Cash on Delivery,Delivered,4
+ORD-104127,2025-09-18,Jatin Naidu,Lucknow,Uttar Pradesh,Fashion,Running Shoes,1,1899.0,,UPI,Delivered,5
+ORD-106439,2025-09-18,Imran Chauhan,Lucknow,Uttar Pradesh,Beauty,Hair Oil,1,237.0,0.0,UPI,Delivered,3
+ORD-107170,2025-08-13,Keerthi Thomas,Mumbai,Maharashtra,Beauty,Lip Balm,4,134.0,0.1,Card,Delivered,5
+ORD-104398,,Rahul Jain,Pune,Maharashtra,Books,Notebook Pack of 6,1,249.0,0.25,UPI,Delivered,4
+ORD-105108,2025-02-01,Harsh Banerjee,Chennai,Tamil Nadu,Beauty,Hair Oil,4,249.0,0.15,Cash on Delivery,Delivered,2
+ORD-104115,,Simran Iyer,Coimbatore,Tamil Nadu,Books,Story Book Set,1,664.0,0.05,UPI,Returned,1
+ORD-105391,,Pooja Mishra,Bengaluru,Karnataka,Beauty,Lip Balm,1,149.0,0.0,,Delivered,
+ORD-105228,,Mehak Thomas,Indore,Madhya Pradesh,Electronics,USB-C Cable,3,749.0,0.2,UPI,Delivered,4
+ORD-105906,,Deepa Iyer,Bengaluru,Karnataka,Fashion,Running Shoes,1,1899.0,0.0,UPI,Delivered,3
+ORD-104812,,Uma Fernandes,Chennai,Tamil Nadu,Fashion,Running Shoes,4,1899.0,0.0,Card,Delivered,4
+ORD-104854,2025-05-04,Manish Fernandes,Pune,Maharashtra,Fashion,Cotton Saree,1,1424.0,0.0,UPI,Delivered,5
+ORD-105397,2025-11-16,Ananya Kulkarni,Chennai,Tamil Nadu,Beauty,Face Wash,2,199.0,0.05,,Delivered,5
+ORD-104498,2025-10-06,Chetan Reddy,Pune,Maharashtra,Beauty,Sunscreen SPF 50,4,349.0,0.05,UPI,Delivered,
+ORD-105697,,Gauri Kulkarni,Gurugram,Haryana,Books,Notebook Pack of 6,1,249.0,0.0,Cash on Delivery,Cancelled,
+ORD-104214,,Harini Chauhan,Vadodara,Gujarat,Fashion,Cotton Kurta,1,799.0,0.1,Card,Delivered,2
+ORD-106530,2025-01-31,Swati Shah,Kolkata,West Bengal,Fashion,Cotton T-shirt,1,359.0,0.05,UPI,Cancelled,
+ORD-107621,,Varun Fernandes,Lucknow,Uttar Pradesh,Fashion,Cotton T-shirt,2,399.0,0.0,UPI,Delivered,3
+ORD-106793,2025-01-22,Naina Singh,Gurugram,Haryana,Books,Notebook Pack of 6,4,249.0,0.05,Net Banking,Delivered,5
+ORD-107616,2025-11-22,Keerthi Kumar,Nagpur,Maharashtra,Home & Kitchen,Steel Water Bottle,1,449.0,0.0,Cash on Delivery,Delivered,4
+ORD-105777,,Suresh Naidu,Pune,Maharashtra,Fashion,Denim Jeans,5,749.0,0.15,UPI,Delivered,
+ORD-106172,,Ishita Das,Kochi,Kerala,Electronics,Bluetooth Speaker,1,1799.0,0.05,UPI,Delivered,4
+ORD-104014,,Naina Menon,Jaipur,Rajasthan,Books,Notebook Pack of 6,4,249.0,0.2,Cash on Delivery,Delivered,3
+ORD-106356,,Simran Hegde,Nagpur,Maharashtra,Home & Kitchen,Double Bedsheet,4,899.0,0.0,,Delivered,4
+ORD-105880,2025-03-10,Pranav Gill,Chennai,Tamil Nadu,Home & Kitchen,Pressure Cooker 3L,4,1599.0,0.2,UPI,Delivered,5
+ORD-105422,,Aarav Sinha,Chennai,Tamil Nadu,Home & Kitchen,LED Desk Lamp,1,749.0,0.25,Cash on Delivery,Delivered,3
+ORD-105260,,Aarav Shah,Ahmedabad,Gujarat,Electronics,Power Bank 10000mAh,5,999.0,0.0,UPI,Delivered,4
+ORD-106571,,Riya Mishra,Bhubaneswar,Odisha,Beauty,Sunscreen SPF 50,1,349.0,0.2,UPI,In Transit,
+ORD-106163,2025-04-23,Simran Kulkarni,Indore,Madhya Pradesh,Home & Kitchen,LED Desk Lamp,1,749.0,0.2,Cash on Delivery,In Transit,
+ORD-105638,,Sana Fernandes,Delhi,Delhi,Beauty,Sunscreen SPF 50,5,349.0,,Card,Cancelled,
+ORD-106022,,Rahul Shah,Kolkata,West Bengal,Books,Notebook Pack of 6,1,749.0,0.15,Card,Delivered,4
+ORD-106512,,Aditya Sharma,Bengaluru,Karnataka,Sports,Yoga Mat,5,599.0,0.0,UPI,Delivered,2
+ORD-107364,2025-12-18,Karan Bansal,Kolkata,West Bengal,Electronics,Smart Watch,5,2499.0,0.0,Net Banking,Delivered,3
+ORD-104282,,Imran Gupta,Jaipur,Rajasthan,Electronics,Wireless Earbuds,1,1234.0,0.15,Cash on Delivery,Delivered,5
+ORD-104287,,Pranav Nair,Delhi,Delhi,Electronics,Wireless Earbuds,4,1299.0,0.15,UPI,Returned,3
+ORD-106697,,Sahil Menon,Kolkata,West Bengal,Books,Exam Guide,5,549.0,0.15,UPI,Delivered,3
+ORD-107576,2025-07-04,Manish Chauhan,Bengaluru,Karnataka,Home & Kitchen,Non-stick Tawa,1,699.0,0.25,UPI,Delivered,2
+ORD-105358,,Aditya Fernandes,Bengaluru,Karnataka,Home & Kitchen,Steel Water Bottle,3,449.0,0.1,Net Banking,Delivered,5
+ORD-105510,,Harsh Rao,Mumbai,Maharashtra,Electronics,Bluetooth Speaker,2,1799.0,0.25,Net Banking,Delivered,1
+ORD-106204,2025-06-25,Aditya Gupta,Hyderabad,Telangana,Sports,Yoga Mat,2,599.0,0.1,Card,Returned,1
+ORD-104176,,Pranav Chatterjee,Mumbai,Maharashtra,Electronics,Smart Watch,1,2374.0,0.0,UPI,Delivered,5
+ORD-105469,,Deepak Kapoor,Bengaluru,Karnataka,Books,Story Book Set,4,699.0,0.1,UPI,Delivered,5
+ORD-105522,,Gaurav Thomas,Hyderabad,Telangana,Electronics,Smart Watch,5,2374.0,0.0,Cash on Delivery,In Transit,
+ORD-106239,,Simran Mishra,Bhubaneswar,Odisha,Home & Kitchen,Pressure Cooker 3L,2,1439.0,0.15,UPI,Delivered,4
+ORD-104072,,Meera Verma,Gurugram,Haryana,Fashion,Cotton Kurta,1,799.0,0.25,UPI,Delivered,4
+ORD-105759,,Ananya Gill,Mumbai,Maharashtra,Home & Kitchen,Steel Water Bottle,1,449.0,0.25,UPI,In Transit,
+ORD-104734,,Pallavi Bhat,Chennai,Tamil Nadu,Electronics,Laptop Stand,1,899.0,0.0,Card,Delivered,3
+ORD-104077,,Arjun Naidu,Nagpur,Maharashtra,Sports,Yoga Mat,2,599.0,0.25,,Delivered,3
+ORD-104990,,Vikram Menon,Delhi,Delhi,Home & Kitchen,Double Bedsheet,1,899.0,0.0,Card,Delivered,4
+ORD-104666,,Arnav Singh,Gurugram,Haryana,Home & Kitchen,Double Bedsheet,5,899.0,0.1,UPI,Delivered,4
+ORD-107336,2025-07-12,Uma Fernandes,Mumbai,Maharashtra,Electronics,Smart Watch,1,2499.0,0.1,Card,Delivered,4
+ORD-104317,2025-04-11,Lakshmi Shah,Mumbai,Maharashtra,Fashion,Cotton Saree,2,1499.0,0.0,UPI,Delivered,4
+ORD-107329,,Deepak Naidu,Mumbai,Maharashtra,Electronics,Bluetooth Speaker,3,1799.0,0.2,Cash on Delivery,Delivered,4
+ORD-104392,,Amit Chatterjee,Pune,Maharashtra,Home & Kitchen,Steel Water Bottle,2,449.0,0.0,UPI,Delivered,5
+ORD-104460,2025-04-25,Sneha Thomas,Mumbai,Maharashtra,Home & Kitchen,LED Desk Lamp,2,749.0,0.1,UPI,Delivered,
+ORD-106704,,Vivek Khan,Hyderabad,Telangana,Electronics,Wireless Earbuds,2,1299.0,0.1,Net Banking,Delivered,5
+ORD-107040,,Sahil Sharma,Chennai,Tamil Nadu,Electronics,USB-C Cable,4,299.0,0.2,UPI,Delivered,5
+ORD-104173,2025-03-30,Siddharth Kumar,Bengaluru,Karnataka,Home & Kitchen,LED Desk Lamp,4,712.0,0.05,Cash on Delivery,Delivered,5
+ORD-105187,,Chetan Gupta,Kolkata,West Bengal,Electronics,Bluetooth Speaker,4,1799.0,0.05,Cash on Delivery,Cancelled,
+ORD-105726,2025-11-14,Anjali Kapoor,Delhi,Delhi,Home & Kitchen,Steel Water Bottle,2,449.0,0.0,UPI,Returned,5
+ORD-104226,,Mehak Verma,Mumbai,Maharashtra,Sports,Skipping Rope,1,199.0,0.15,Net Banking,Delivered,4
+ORD-106948,,Farhan Chatterjee,Mumbai,Maharashtra,Beauty,Sunscreen SPF 50,1,314.0,0.0,Card,Delivered,5
+ORD-107280,,Pooja Joshi,Mumbai,Maharashtra,Books,Notebook Pack of 6,1,249.0,0.05,Card,In Transit,
+ORD-106220,,Meera Singh,Bengaluru,Karnataka,Home & Kitchen,Steel Water Bottle,1,449.0,0.15,UPI,Delivered,2
+ORD-105576,,Vikram Saxena,Delhi,Delhi,Electronics,Smart Watch,1,2374.0,0.0,UPI,Delivered,3
+ORD-107076,2025-06-20,Bhavna Sharma,Jaipur,Rajasthan,Electronics,Bluetooth Speaker,3,1799.0,0.25,Cash on Delivery,Delivered,5
+ORD-105946,,Suresh Banerjee,Hyderabad,Telangana,Books,Exam Guide,5,549.0,0.25,UPI,Delivered,
+ORD-107376,,Dhruv Rao,Mumbai,Maharashtra,Sports,Skipping Rope,2,199.0,0.0,UPI,Returned,2
+ORD-107598,,Naina Gupta,Mumbai,Maharashtra,Fashion,Denim Jeans,2,1199.0,0.15,UPI,Delivered,5
+ORD-104597,2025-05-30,Rahul Mishra,Hyderabad,Telangana,Fashion,Cotton T-shirt,1,399.0,0.25,Cash on Delivery,Delivered,
+ORD-106695,,Sneha Singh,Delhi,Delhi,Electronics,Bluetooth Speaker,1,1799.0,0.05,UPI,Delivered,4
+ORD-104402,,Nikhil Kumar,Mysuru,Karnataka,Fashion,Cotton Saree,4,1499.0,0.0,UPI,Delivered,4
+ORD-105090,,Priya Naidu,Pune,Maharashtra,Sports,Badminton Racket,3,899.0,0.2,UPI,Cancelled,
+ORD-104779,,Riya Hegde,Mumbai,Maharashtra,Beauty,Sunscreen SPF 50,3,332.0,0.2,UPI,Delivered,1
+ORD-105004,,Sneha Joshi,Bengaluru,Karnataka,Fashion,Cotton T-shirt,2,399.0,0.0,Net Banking,Delivered,4
+ORD-107042,,Nikhil Gupta,Pune,Maharashtra,Fashion,Cotton Kurta,4,749.0,0.2,Card,Delivered,4
+ORD-104010,2025-02-16,Yash Sharma,Indore,Madhya Pradesh,Home & Kitchen,LED Desk Lamp,2,749.0,0.15,Card,Delivered,4
+ORD-105689,,Farhan Fernandes,Pune,Maharashtra,Electronics,Wireless Earbuds,1,1299.0,0.1,UPI,Delivered,
+ORD-104630,2025-03-03,Gaurav Bansal,Bhubaneswar,Odisha,Beauty,Hair Oil,3,237.0,0.1,Cash on Delivery,Cancelled,
+ORD-104590,,Radhika Sharma,Lucknow,Uttar Pradesh,Electronics,Bluetooth Speaker,1,1799.0,0.15,UPI,Delivered,3
+ORD-105859,,Sanjay Joshi,Thiruvananthapuram,Kerala,Home & Kitchen,Non-stick Tawa,4,629.0,0.0,Card,Delivered,5
+ORD-107242,,Divya Rao,Chennai,Tamil Nadu,Fashion,Cotton Kurta,2,719.0,0.1,Cash on Delivery,Delivered,3
+ORD-105852,2025-09-24,Harini Sinha,Vadodara,Gujarat,Books,Story Book Set,4,664.0,0.15,Cash on Delivery,Delivered,4
+ORD-104078,2025-09-18,Bhavna Jain,Hyderabad,Telangana,Home & Kitchen,Steel Water Bottle,1,449.0,0.1,Card,Delivered,
+ORD-104972,,Jaya Singh,Gurugram,Haryana,Beauty,Hair Oil,2,249.0,0.05,Card,Delivered,5
+ORD-105242,,Mehak Das,Hyderabad,Telangana,Sports,Skipping Rope,1,199.0,0.0,Cash on Delivery,Delivered,
+ORD-106154,,Pranav Chatterjee,Thiruvananthapuram,Kerala,Beauty,Sunscreen SPF 50,1,349.0,0.0,UPI,Cancelled,
+ORD-107571,,Ananya Iyer,Delhi,Delhi,Electronics,Laptop Stand,1,899.0,0.2,UPI,Delivered,
+ORD-105124,,Ishita Shah,Ahmedabad,Gujarat,Home & Kitchen,Steel Water Bottle,4,404.0,0.1,Cash on Delivery,Delivered,4
+ORD-104183,,Vikram Kumar,Kolkata,West Bengal,Fashion,Cotton T-shirt,5,399.0,0.05,Cash on Delivery,Delivered,3
+ORD-105139,2025-05-07,Amit Sinha,Hyderabad,Telangana,Fashion,Denim Jeans,4,1199.0,0.15,Card,Delivered,4
+ORD-107159,,Naina Verma,Gurugram,Haryana,Electronics,USB-C Cable,5,299.0,0.15,UPI,Cancelled,
+ORD-106372,,Manish Agarwal,Delhi,Delhi,Sports,Badminton Racket,1,809.0,,UPI,Delivered,5
+ORD-105018,,Zoya Verma,Ahmedabad,Gujarat,Electronics,Wireless Earbuds,3,1234.0,0.0,UPI,Delivered,1
+ORD-106459,2025-11-09,Nandini Mishra,Bengaluru,Karnataka,Home & Kitchen,Pressure Cooker 3L,1,1519.0,0.2,Card,Delivered,4
+ORD-106931,,Harini Rao,Bengaluru,Karnataka,Fashion,Cotton Kurta,2,799.0,0.1,Card,Delivered,5
+ORD-105998,2025-07-23,Pranav Pillai,Mumbai,Maharashtra,Fashion,Denim Jeans,1,1139.0,0.2,Card,Delivered,
+ORD-106507,,Chitra Khan,Delhi,Delhi,Electronics,Smart Watch,1,2374.0,0.0,Cash on Delivery,Delivered,4
+ORD-105807,,Karan Bansal,Bengaluru,Karnataka,Electronics,Smart Watch,2,2374.0,0.15,Cash on Delivery,Delivered,
+ORD-107536,2025-06-09,Siddharth Mishra,Nagpur,Maharashtra,Sports,Yoga Mat,4,569.0,0.0,Cash on Delivery,Delivered,5
+ORD-105552,,Arnav Yadav,Chennai,Tamil Nadu,Sports,Cricket Bat,1,1299.0,0.2,UPI,Delivered,4
+ORD-106777,,Aditi Pillai,Kochi,Kerala,Home & Kitchen,LED Desk Lamp,5,749.0,0.15,Cash on Delivery,Delivered,4
+ORD-104024,2025-08-26,Deepak Bansal,Mumbai,Maharashtra,Home & Kitchen,Pressure Cooker 3L,5,1599.0,0.1,UPI,Delivered,5
+ORD-105466,,Bhavna Pillai,Ahmedabad,Gujarat,Beauty,Lip Balm,2,149.0,0.0,UPI,Delivered,1
+ORD-106399,,Gauri Thomas,Hyderabad,Telangana,Electronics,USB-C Cable,5,299.0,0.1,UPI,Cancelled,
+ORD-107195,,Kabir Pillai,Bengaluru,Karnataka,Electronics,Smart Watch,1,2499.0,0.0,Cash on Delivery,Delivered,4
+ORD-104900,2025-08-05,Bhavna Kumar,Chennai,Tamil Nadu,Home & Kitchen,Pressure Cooker 3L,1,1519.0,0.1,Card,In Transit,
+ORD-106062,,Ritesh Gill,Hyderabad,Telangana,Electronics,Laptop Stand,1,899.0,0.2,Card,Delivered,4
+ORD-106561,2025-05-25,Ishita Sinha,Coimbatore,Tamil Nadu,Fashion,Denim Jeans,5,1199.0,0.0,UPI,Returned,2
+ORD-104383,,Mehak Banerjee,Bengaluru,Karnataka,Fashion,Cotton T-shirt,5,359.0,0.05,UPI,Delivered,4
+ORD-104224,,Sanjay Patel,Delhi,Delhi,Sports,Yoga Mat,1,599.0,0.1,UPI,Delivered,4
+ORD-106661,2025-03-16,Harsh Nair,Kochi,Kerala,Fashion,Denim Jeans,2,1079.0,0.25,Cash on Delivery,Delivered,
+ORD-106708,,Swati Pillai,Delhi,Delhi,Home & Kitchen,Non-stick Tawa,5,699.0,0.0,UPI,Delivered,4
+ORD-107147,,Dhruv Iyer,Hyderabad,Telangana,Fashion,Denim Jeans,1,1199.0,0.15,UPI,Returned,1
+ORD-107067,,Priya Desai,Coimbatore,Tamil Nadu,Books,Paperback Novel,1,299.0,0.0,Card,Delivered,1
+ORD-107094,,Harsh Hegde,Lucknow,Uttar Pradesh,Electronics,Bluetooth Speaker,2,1709.0,0.1,Card,Delivered,
+ORD-104892,,Siddharth Bhat,Bengaluru,Karnataka,Fashion,Denim Jeans,3,1199.0,0.1,Cash on Delivery,Delivered,5
+ORD-106866,,Rohan Iyer,Mysuru,Karnataka,Fashion,Cotton Kurta,5,799.0,0.05,UPI,Delivered,
+ORD-104651,2025-11-05,Jatin Shah,Bengaluru,Karnataka,Beauty,Lip Balm,1,149.0,0.0,UPI,Cancelled,
+ORD-105871,,Simran Kapoor,Delhi,Delhi,Electronics,Smart Watch,4,2499.0,0.15,Card,Returned,2
+ORD-106228,,Gaurav Yadav,Bengaluru,Karnataka,Home & Kitchen,Non-stick Tawa,2,699.0,0.25,UPI,Delivered,
+ORD-106095,,Imran Desai,Pune,Maharashtra,Fashion,Denim Jeans,1,1079.0,0.1,Card,Delivered,5
+ORD-105033,,Tarun Singh,Bengaluru,Karnataka,Electronics,USB-C Cable,1,299.0,0.05,UPI,Delivered,5
+ORD-105527,,Farhan Menon,Nagpur,Maharashtra,Electronics,Smart Watch,1,2499.0,0.0,UPI,Delivered,5
+ORD-105832,,Sana Banerjee,Pune,Maharashtra,Beauty,Face Wash,5,199.0,0.0,Cash on Delivery,Delivered,2
+ORD-106139,2025-10-13,Arnav Naidu,Bengaluru,Karnataka,Electronics,Power Bank 10000mAh,1,999.0,0.05,UPI,Delivered,4
+ORD-105625,,Rohan Mishra,Delhi,Delhi,Home & Kitchen,Steel Water Bottle,1,449.0,0.25,UPI,In Transit,
+ORD-106246,2025-06-01,Aditi Joshi,Thiruvananthapuram,Kerala,Fashion,Cotton Kurta,4,759.0,0.1,Card,Delivered,4
+ORD-107319,,Ananya Yadav,Kolkata,West Bengal,Electronics,USB-C Cable,1,299.0,0.15,UPI,Delivered,5
+ORD-107192,,Rohan Gupta,Nagpur,Maharashtra,Fashion,Running Shoes,3,1899.0,0.25,UPI,Delivered,
+ORD-106197,,Jatin Nair,Kochi,Kerala,Beauty,Lip Balm,5,149.0,0.1,Cash on Delivery,Delivered,4
+ORD-106675,,Rahul Kumar,Lucknow,Uttar Pradesh,Fashion,Cotton Saree,1,1499.0,0.0,UPI,Delivered,5
+ORD-107140,2025-07-20,Vivek Jain,Mumbai,Maharashtra,Fashion,Cotton T-shirt,2,399.0,0.1,Card,Cancelled,
+ORD-104798,,Chitra Yadav,Hyderabad,Telangana,Books,Exam Guide,5,549.0,0.0,UPI,Delivered,3
+ORD-104019,,Tarun Agarwal,Bengaluru,Karnataka,Home & Kitchen,Non-stick Tawa,2,699.0,0.15,UPI,Returned,2
+ORD-107477,2025-04-10,Neha Fernandes,Ahmedabad,Gujarat,Sports,Cricket Bat,1,1299.0,0.2,,Delivered,4
+ORD-104367,,Nikhil Chauhan,Delhi,Delhi,Sports,Skipping Rope,1,199.0,0.2,UPI,Delivered,
+ORD-106006,2025-12-23,Bhavna Khan,Bengaluru,Karnataka,Sports,Cricket Bat,1,1169.0,0.25,Cash on Delivery,Delivered,4
+ORD-104414,,Farhan Bansal,Ahmedabad,Gujarat,Electronics,Bluetooth Speaker,2,1799.0,0.2,UPI,Delivered,
+ORD-104489,,Shreya Menon,Hyderabad,Telangana,Electronics,Laptop Stand,5,899.0,0.1,Card,Delivered,4
+ORD-105721,,Farhan Agarwal,Chennai,Tamil Nadu,Books,Paperback Novel,5,299.0,0.15,UPI,Cancelled,
+ORD-107287,,Jaya Thomas,Pune,Maharashtra,Fashion,Running Shoes,2,1899.0,0.0,Card,Cancelled,
+ORD-104130,,Lakshmi Khan,Bengaluru,Karnataka,Electronics,Power Bank 10000mAh,5,999.0,0.2,Net Banking,Delivered,5
+ORD-106392,,Tarun Kulkarni,Coimbatore,Tamil Nadu,Home & Kitchen,LED Desk Lamp,2,749.0,0.1,UPI,Delivered,4
+ORD-107553,,Naveen Sharma,Indore,Madhya Pradesh,Beauty,Sunscreen SPF 50,1,314.0,0.2,Net Banking,Delivered,3
+ORD-104958,,Ritesh Desai,Ahmedabad,Gujarat,Books,Paperback Novel,2,299.0,0.1,Cash on Delivery,Delivered,
+ORD-107274,,Pranav Chatterjee,Pune,Maharashtra,Electronics,Smart Watch,5,2499.0,0.0,Cash on Delivery,Delivered,
+ORD-107520,,Swati Banerjee,Bengaluru,Karnataka,Electronics,Bluetooth Speaker,2,1709.0,0.0,Net Banking,Returned,1
+ORD-106889,,Pallavi Thomas,Delhi,Delhi,Electronics,Power Bank 10000mAh,1,999.0,0.0,UPI,Delivered,4
+ORD-104883,2025-05-17,Manish Yadav,Gurugram,Haryana,Books,Story Book Set,2,664.0,0.25,,Delivered,5
+ORD-107594,,Keerthi Yadav,Bengaluru,Karnataka,Home & Kitchen,LED Desk Lamp,3,749.0,0.05,Card,Delivered,5
+ORD-107251,,Sneha Saxena,Chennai,Tamil Nadu,Home & Kitchen,Double Bedsheet,1,899.0,0.2,UPI,Delivered,5
+ORD-105898,,Sanjay Kapoor,Hyderabad,Telangana,Electronics,Bluetooth Speaker,1,1799.0,0.05,Net Banking,Delivered,3
+ORD-105584,,Aarav Joshi,Bengaluru,Karnataka,Electronics,Wireless Earbuds,1,1299.0,0.25,UPI,Delivered,5
+ORD-104059,,Suresh Nair,Thiruvananthapuram,Kerala,Fashion,Cotton T-shirt,2,399.0,0.1,Card,Delivered,1
+ORD-105350,,Jaya Jain,Vadodara,Gujarat,Fashion,Denim Jeans,2,1139.0,0.2,UPI,Delivered,4
+ORD-105793,,Divya Bhat,Bhubaneswar,Odisha,Fashion,Running Shoes,3,1899.0,0.15,UPI,Delivered,
+ORD-105580,,Nikhil Mishra,Hyderabad,Telangana,Electronics,Bluetooth Speaker,1,1799.0,0.0,Cash on Delivery,Delivered,4
+ORD-106187,,Manish Saxena,Mumbai,Maharashtra,Home & Kitchen,Steel Water Bottle,1,449.0,0.0,Net Banking,In Transit,
+ORD-107236,,Mehak Mishra,Kolkata,West Bengal,Books,Notebook Pack of 6,3,237.0,,UPI,Delivered,
+ORD-106944,,Aditya Kumar,Mumbai,Maharashtra,Home & Kitchen,LED Desk Lamp,3,749.0,,Card,Delivered,3
+ORD-105436,2025-08-08,Tarun Singh,Delhi,Delhi,Home & Kitchen,Non-stick Tawa,5,664.0,0.1,Card,Returned,2
+ORD-104929,,Imran Banerjee,Mumbai,Maharashtra,Fashion,Running Shoes,5,1899.0,0.1,Card,Delivered,
+ORD-104412,,Neha Mishra,Chandigarh,Chandigarh,Books,Paperback Novel,1,299.0,0.25,UPI,Delivered,5
+ORD-106992,,Vivek Kumar,Mumbai,Maharashtra,Fashion,Denim Jeans,1,1199.0,0.1,Net Banking,Delivered,4
+ORD-107223,,Kavya Hegde,Pune,Maharashtra,Fashion,Denim Jeans,2,1199.0,0.0,Card,Delivered,
+ORD-105653,2025-07-26,Rahul Iyer,Mumbai,Maharashtra,Home & Kitchen,Double Bedsheet,2,899.0,0.05,UPI,Delivered,5
+ORD-104557,,Ananya Shah,Bengaluru,Karnataka,Beauty,Hair Oil,4,249.0,0.0,Net Banking,Delivered,
+ORD-107034,2025-12-22,Chitra Fernandes,Chennai,Tamil Nadu,Fashion,Cotton Saree,1,1499.0,0.1,Cash on Delivery,Delivered,4
+ORD-105735,,Vikram Verma,Bengaluru,Karnataka,Home & Kitchen,LED Desk Lamp,1,749.0,0.05,UPI,Delivered,4
+ORD-107546,2025-05-10,Abhishek Kulkarni,Bengaluru,Karnataka,Electronics,Smart Watch,2,2374.0,0.0,Card,Delivered,
+ORD-106144,2025-03-16,Sana Bhat,Pune,Maharashtra,Fashion,Denim Jeans,2,1139.0,0.1,UPI,Delivered,5
+ORD-105862,,Jatin Chatterjee,Coimbatore,Tamil Nadu,Electronics,Smart Watch,5,2499.0,0.0,Cash on Delivery,Delivered,
+ORD-105414,,Radhika Verma,Ahmedabad,Gujarat,Sports,Badminton Racket,1,899.0,0.05,Card,Delivered,
+ORD-107517,2025-09-27,Arnav Joshi,Mumbai,Maharashtra,Electronics,Wireless Earbuds,1,1299.0,0.2,,Delivered,4
+ORD-105604,,Aditi Sharma,Chandigarh,Chandigarh,Books,Exam Guide,3,549.0,0.1,Cash on Delivery,Returned,5
+ORD-104982,2025-09-28,Kavya Khan,Hyderabad,Telangana,Fashion,Running Shoes,2,1899.0,0.25,Cash on Delivery,Delivered,4
+ORD-104951,,Bharat Verma,Hyderabad,Telangana,Electronics,Wireless Earbuds,5,1299.0,,Cash on Delivery,Delivered,3
+ORD-106736,,Yash Yadav,Delhi,Delhi,Beauty,Sunscreen SPF 50,2,349.0,0.15,UPI,Returned,4
+ORD-107166,,Dhruv Naidu,Gurugram,Haryana,Electronics,Wireless Earbuds,1,1234.0,0.1,Net Banking,Returned,4
+ORD-104030,,Gauri Sharma,Mysuru,Karnataka,Beauty,Face Wash,1,199.0,0.0,UPI,Delivered,3
+ORD-106928,,Harsh Sinha,Mumbai,Maharashtra,Fashion,Cotton Saree,5,1499.0,0.2,UPI,Delivered,
+ORD-106494,,Ritesh Hegde,Chennai,Tamil Nadu,Books,Paperback Novel,1,284.0,0.15,UPI,Delivered,
+ORD-105016,,Pallavi Naidu,Chennai,Tamil Nadu,Sports,Skipping Rope,1,199.0,0.2,UPI,Delivered,
+ORD-105570,,Shreya Fernandes,Nagpur,Maharashtra,Electronics,Smart Watch,1,2499.0,0.0,UPI,Delivered,5
+ORD-106451,,Abhishek Banerjee,Hyderabad,Telangana,Sports,Skipping Rope,2,199.0,0.1,Cash on Delivery,Cancelled,
+ORD-104446,,Radhika Gill,Coimbatore,Tamil Nadu,Beauty,Lip Balm,3,149.0,0.1,UPI,Delivered,5
+ORD-106954,,Kabir Saxena,Bengaluru,Karnataka,Electronics,Power Bank 10000mAh,1,899.0,0.0,UPI,Cancelled,
+ORD-107016,,Sneha Mishra,Delhi,Delhi,Fashion,Cotton Kurta,1,799.0,0.0,Net Banking,Returned,5
+ORD-105692,,Gauri Naidu,Delhi,Delhi,Fashion,Cotton Saree,3,1499.0,,Cash on Delivery,Delivered,4
+ORD-106385,2025-12-26,Varun Jain,Ahmedabad,Gujarat,Home & Kitchen,Pressure Cooker 3L,1,1599.0,0.0,Card,Cancelled,
+ORD-104738,,Pranav Saxena,Chandigarh,Chandigarh,Fashion,Running Shoes,4,1709.0,0.2,Cash on Delivery,Delivered,5
+ORD-105097,,Nikhil Nair,Lucknow,Uttar Pradesh,Fashion,Running Shoes,2,1804.0,0.05,UPI,Delivered,
+ORD-106646,,Farah Hegde,Bengaluru,Karnataka,Sports,Badminton Racket,1,899.0,,UPI,Delivered,3
+ORD-106841,2025-10-06,Farah Jain,Nagpur,Maharashtra,Electronics,Bluetooth Speaker,1,1799.0,0.1,UPI,Delivered,4
+ORD-106715,,Abhishek Iyer,Ahmedabad,Gujarat,Electronics,Power Bank 10000mAh,4,999.0,0.0,Card,Delivered,5
+ORD-106546,,Rohan Menon,,Maharashtra,Books,Exam Guide,2,549.0,0.25,UPI,Delivered,5
+ORD-106978,,Tanvi Das,Delhi,Delhi,Sports,Badminton Racket,1,899.0,0.2,Card,Delivered,5
+ORD-105784,,Gauri Agarwal,,Chandigarh,Fashion,Cotton T-shirt,1,399.0,0.05,Net Banking,Delivered,4
+ORD-104696,,Anjali Joshi,Ahmedabad,Gujarat,Fashion,Cotton Saree,2,1424.0,0.25,Card,Delivered,5
+ORD-105451,2025-11-04,Lakshmi Rao,Delhi,Delhi,Books,Paperback Novel,1,299.0,0.0,UPI,In Transit,
+ORD-104476,,Vikram Sinha,Ahmedabad,Gujarat,Home & Kitchen,Pressure Cooker 3L,1,1599.0,0.0,UPI,Delivered,3
+ORD-106536,,Kabir Khan,Kochi,Kerala,Beauty,Face Wash,1,199.0,0.1,UPI,Returned,2
+ORD-105296,,Anjali Das,Bengaluru,Karnataka,Beauty,Lip Balm,2,149.0,0.0,UPI,Returned,3
+ORD-105634,,Varun Jain,Chennai,Tamil Nadu,Books,Notebook Pack of 6,1,249.0,0.2,UPI,Delivered,3
+ORD-105646,2025-02-25,Nandini Reddy,Delhi,Delhi,Fashion,Cotton Kurta,2,799.0,0.2,UPI,Delivered,
+ORD-104945,,Uma Fernandes,Gurugram,Haryana,Home & Kitchen,LED Desk Lamp,1,749.0,0.0,UPI,Delivered,1
+ORD-104770,,Kavya Verma,Kolkata,West Bengal,Sports,Cricket Bat,4,1234.0,0.1,Card,Delivered,5
+ORD-104289,,Mohit Patel,Kochi,Kerala,Electronics,USB-C Cable,4,299.0,0.05,Cash on Delivery,Returned,2
+ORD-107625,,Aditya Reddy,Hyderabad,Telangana,Fashion,Running Shoes,2,1899.0,0.15,UPI,Delivered,
+ORD-107609,,Naina Yadav,Mumbai,Maharashtra,Sports,Badminton Racket,3,749.0,0.25,UPI,Delivered,2
+ORD-105154,,Sneha Bhat,Mumbai,Maharashtra,Sports,Skipping Rope,1,199.0,0.1,UPI,In Transit,
+ORD-107134,,Arjun Gupta,Kolkata,West Bengal,Fashion,Cotton T-shirt,3,399.0,0.05,UPI,Delivered,4
+ORD-104532,,Aarav Thomas,Delhi,Delhi,Home & Kitchen,LED Desk Lamp,2,749.0,0.0,Cash on Delivery,Delivered,4
+ORD-107226,,Ishita Khan,Bengaluru,Karnataka,Beauty,Hair Oil,1,249.0,0.1,UPI,Delivered,4
+ORD-104986,2025-11-11,Nandini Verma,Bengaluru,Karnataka,Fashion,Running Shoes,1,1899.0,0.2,Cash on Delivery,Delivered,4
+ORD-104943,,Farhan Kapoor,Delhi,Delhi,Home & Kitchen,Non-stick Tawa,1,664.0,0.25,UPI,Delivered,5
+ORD-105246,,Tarun Joshi,Hyderabad,Telangana,Fashion,Cotton T-shirt,1,399.0,0.05,Card,Delivered,4
+ORD-105072,2025-02-26,Chetan Thomas,Mumbai,Maharashtra,Books,Exam Guide,2,549.0,0.0,UPI,Cancelled,
+ORD-105041,2025-11-13,Chetan Reddy,Nagpur,Maharashtra,Beauty,Sunscreen SPF 50,1,349.0,0.1,Card,Delivered,5
+ORD-105787,,Pallavi Bansal,Ahmedabad,Gujarat,Home & Kitchen,LED Desk Lamp,2,749.0,0.05,UPI,Delivered,1
+ORD-104896,,Tanvi Banerjee,Pune,Maharashtra,Fashion,Cotton Saree,1,1499.0,0.0,Card,Delivered,5
+ORD-105367,,Uma Iyer,Lucknow,Uttar Pradesh,Books,Notebook Pack of 6,4,249.0,0.15,UPI,Delivered,
+ORD-105756,,Simran Agarwal,Kolkata,West Bengal,Home & Kitchen,LED Desk Lamp,1,749.0,0.0,UPI,Delivered,5
+ORD-107537,,Aditi Singh,Hyderabad,Telangana,Beauty,Lip Balm,2,149.0,0.25,Card,Delivered,4
+ORD-106461,,Ananya Singh,,West Bengal,Home & Kitchen,Non-stick Tawa,1,749.0,0.1,UPI,Delivered,2
+ORD-106206,2025-07-13,Zoya Patel,Lucknow,Uttar Pradesh,Books,Exam Guide,2,549.0,0.0,UPI,Delivered,
+ORD-107415,,Mehak Banerjee,Pune,Maharashtra,Fashion,Denim Jeans,3,1199.0,0.1,Card,Delivered,5
+ORD-106666,,Chitra Agarwal,Lucknow,Uttar Pradesh,Electronics,Smart Watch,5,2499.0,0.05,UPI,Delivered,5
+ORD-106064,,Kunal Gupta,Hyderabad,Telangana,Fashion,Cotton Kurta,1,799.0,0.25,UPI,Delivered,5
+ORD-104747,,Nandini Patel,Bengaluru,Karnataka,Electronics,Wireless Earbuds,5,1299.0,0.25,UPI,Delivered,
+ORD-106767,,Imran Chatterjee,Hyderabad,Telangana,Electronics,Smart Watch,2,2499.0,0.0,Card,Returned,3
+ORD-104046,,Neha Iyer,Gurugram,Haryana,Sports,Cricket Bat,4,1299.0,0.1,UPI,In Transit,
+ORD-107112,,Bharat Sharma,Chennai,Tamil Nadu,Electronics,Power Bank 10000mAh,1,999.0,0.0,UPI,Delivered,5
+ORD-104478,,Uma Gupta,Bengaluru,Karnataka,Beauty,Hair Oil,4,249.0,0.1,UPI,Returned,1
+ORD-107635,,Aarav Menon,Chennai,Tamil Nadu,Fashion,Cotton T-shirt,2,399.0,0.15,UPI,Delivered,
+ORD-105080,,Aditya Nair,Coimbatore,Tamil Nadu,Beauty,Sunscreen SPF 50,1,332.0,0.1,UPI,Delivered,
+ORD-104607,,Siddharth Desai,Pune,Maharashtra,Electronics,Smart Watch,2,2499.0,0.15,UPI,Delivered,3
+ORD-105921,,Harsh Bansal,Gurugram,Haryana,Beauty,Face Wash,1,199.0,0.1,Card,Delivered,5
+ORD-104337,,Radhika Bhat,Chennai,Tamil Nadu,Home & Kitchen,Double Bedsheet,2,899.0,0.0,Cash on Delivery,Delivered,4
+ORD-106136,,Gaurav Agarwal,Lucknow,Uttar Pradesh,Fashion,Cotton T-shirt,1,379.0,0.15,UPI,Delivered,3
+ORD-104922,,Gauri Sinha,Chennai,Tamil Nadu,Electronics,Smart Watch,2,2499.0,0.0,Cash on Delivery,Delivered,5
+ORD-106334,,Gaurav Gupta,Kolkata,West Bengal,Books,Notebook Pack of 6,1,249.0,0.2,UPI,Delivered,4
+ORD-105266,,Keerthi Patel,Bengaluru,Karnataka,Home & Kitchen,LED Desk Lamp,1,674.0,0.0,Cash on Delivery,Delivered,3
+ORD-105932,,Yash Saxena,Chennai,Tamil Nadu,Fashion,Cotton Saree,5,1424.0,0.2,Card,Delivered,5
+ORD-105377,,Varun Joshi,Kolkata,West Bengal,Fashion,Cotton Kurta,1,799.0,0.1,Net Banking,Delivered,4
+ORD-105688,,Arjun Reddy,Lucknow,Uttar Pradesh,Fashion,Cotton Saree,1,1499.0,0.05,Card,Delivered,4
+ORD-105925,2025-10-01,Rahul Reddy,Chennai,Tamil Nadu,Home & Kitchen,Non-stick Tawa,1,699.0,0.0,Net Banking,Delivered,4
+ORD-105349,,Varun Kumar,Gurugram,Haryana,Fashion,Cotton Saree,5,1424.0,,Cash on Delivery,Delivered,5
+ORD-105994,,Abhishek Chauhan,Mumbai,Maharashtra,Sports,Yoga Mat,2,599.0,0.0,Net Banking,Returned,3
+ORD-104240,,Kavya Banerjee,Ahmedabad,Gujarat,Home & Kitchen,Double Bedsheet,4,809.0,0.05,UPI,Delivered,
+ORD-106014,,Chetan Kumar,Bengaluru,Karnataka,Home & Kitchen,Non-stick Tawa,1,699.0,0.1,UPI,Delivered,4
+ORD-104647,,Sahil Das,Kochi,Kerala,Books,Exam Guide,5,522.0,,UPI,Delivered,5
+ORD-105950,2025-07-22,Farah Verma,,Delhi,Sports,Skipping Rope,2,749.0,0.0,Card,Delivered,2
+ORD-104091,,Dhruv Sinha,Jaipur,Rajasthan,Fashion,Denim Jeans,2,1199.0,0.1,UPI,Delivered,4
+ORD-104727,,Ritesh Sinha,Mysuru,Karnataka,Books,Story Book Set,2,699.0,0.05,Cash on Delivery,Delivered,5
+ORD-106007,2025-10-14,Kunal Desai,Indore,Madhya Pradesh,Fashion,Running Shoes,2,1899.0,0.25,UPI,Delivered,
+ORD-104628,2025-03-02,Aanya Iyer,Pune,Maharashtra,Fashion,Cotton Kurta,1,799.0,0.25,Card,Delivered,3
+ORD-105716,,Shreya Singh,Pune,Maharashtra,Electronics,Power Bank 10000mAh,1,899.0,0.0,Card,Delivered,5
+ORD-105305,,Swati Pillai,Mysuru,Karnataka,Fashion,Cotton Saree,4,1499.0,0.1,UPI,Delivered,4
+ORD-106319,,Farah Menon,Hyderabad,Telangana,Fashion,Denim Jeans,1,1139.0,0.25,UPI,Delivered,3
+ORD-107500,,Dhruv Desai,Hyderabad,Telangana,Beauty,Sunscreen SPF 50,1,349.0,0.0,UPI,Cancelled,
+ORD-107399,2025-07-27,Dhruv Kulkarni,Kolkata,West Bengal,Electronics,Wireless Earbuds,1,1299.0,0.05,Cash on Delivery,Returned,
+ORD-106878,,Aarav Rao,Bengaluru,Karnataka,Home & Kitchen,Non-stick Tawa,2,699.0,0.1,Cash on Delivery,Delivered,5
+ORD-105211,,Suresh Kumar,Kolkata,West Bengal,Fashion,Cotton Saree,4,1499.0,0.1,UPI,Delivered,4
+ORD-106483,,Shreya Fernandes,Bengaluru,Karnataka,Books,Paperback Novel,2,299.0,0.1,Cash on Delivery,Delivered,
+ORD-105088,,Keerthi Thomas,Delhi,Delhi,Beauty,Face Wash,2,199.0,,UPI,Delivered,2
+ORD-104815,,Abhishek Hegde,Chennai,Tamil Nadu,Fashion,Denim Jeans,1,1199.0,0.1,UPI,Delivered,5
+ORD-107567,,Nikhil Bansal,Chennai,Tamil Nadu,Electronics,USB-C Cable,5,299.0,0.05,Card,Returned,
+ORD-106645,,Karan Chauhan,Kolkata,West Bengal,Home & Kitchen,Non-stick Tawa,1,699.0,0.0,UPI,Delivered,
+ORD-104831,,Yash Patel,Ahmedabad,Gujarat,Home & Kitchen,Pressure Cooker 3L,1,1599.0,0.2,Cash on Delivery,Delivered,5
+ORD-107315,2025-04-17,Harini Kulkarni,Vadodara,Gujarat,Home & Kitchen,Non-stick Tawa,3,699.0,0.1,Card,Returned,
+ORD-107551,,Farah Chauhan,Pune,Maharashtra,Home & Kitchen,Non-stick Tawa,2,699.0,0.15,UPI,Returned,
+ORD-107533,,Rohan Chatterjee,Mumbai,Maharashtra,Fashion,Cotton Kurta,3,799.0,0.25,UPI,Delivered,4
+ORD-106418,,Uma Singh,Jaipur,Rajasthan,Electronics,Wireless Earbuds,1,1299.0,0.15,Net Banking,Delivered,5
+ORD-105328,,Ritesh Desai,Gurugram,Haryana,Beauty,Sunscreen SPF 50,2,749.0,0.1,UPI,Delivered,4
+ORD-104897,,Sahil Bansal,Nagpur,Maharashtra,Books,Exam Guide,3,522.0,0.2,Card,Delivered,2
+ORD-105126,,Sneha Singh,Delhi,Delhi,Books,Notebook Pack of 6,2,249.0,0.2,Net Banking,Delivered,4
+ORD-106981,,Bhavna Sharma,Delhi,Delhi,Sports,Cricket Bat,1,1299.0,0.0,UPI,Returned,1
+ORD-106631,,Zoya Rao,Delhi,Delhi,Beauty,Lip Balm,4,142.0,0.0,Cash on Delivery,Delivered,5
+ORD-105912,,Siddharth Desai,Delhi,Delhi,Fashion,Cotton Saree,1,1424.0,0.1,UPI,Delivered,3
+ORD-105416,,Vivek Menon,Delhi,Delhi,Sports,Cricket Bat,1,1299.0,0.25,UPI,Delivered,5
+ORD-107156,,Jatin Joshi,Coimbatore,Tamil Nadu,Beauty,Sunscreen SPF 50,3,332.0,0.0,UPI,Returned,3
+ORD-107379,,Lakshmi Gill,Ahmedabad,Gujarat,Fashion,Cotton Kurta,1,799.0,,,Delivered,
+ORD-105165,,Harini Gupta,Mumbai,Maharashtra,Books,Paperback Novel,2,299.0,0.05,Card,Delivered,5
+ORD-104067,,Nandini Shah,Kolkata,West Bengal,Sports,Badminton Racket,1,899.0,0.1,Card,Delivered,
+ORD-106055,,Mohit Saxena,Chennai,Tamil Nadu,Fashion,Cotton T-shirt,2,379.0,0.0,Card,Delivered,5
+ORD-106702,2025-05-27,Jatin Chatterjee,Delhi,Delhi,Home & Kitchen,LED Desk Lamp,1,749.0,0.1,Cash on Delivery,In Transit,
+ORD-105269,2025-11-17,Priya Naidu,Ahmedabad,Gujarat,Electronics,Wireless Earbuds,1,1234.0,0.1,Card,Delivered,
+ORD-107346,2025-10-20,Naveen Iyer,Kolkata,West Bengal,Electronics,Bluetooth Speaker,4,1709.0,0.0,UPI,Delivered,4
+ORD-107383,,Simran Bhat,Coimbatore,Tamil Nadu,Fashion,Running Shoes,3,1899.0,0.1,,Delivered,4
+ORD-106106,,Neha Gupta,Mumbai,Maharashtra,Fashion,Cotton Saree,1,1499.0,0.15,Cash on Delivery,Delivered,5
+ORD-104428,,Ananya Agarwal,Hyderabad,Telangana,Beauty,Sunscreen SPF 50,1,349.0,0.0,Cash on Delivery,Delivered,3
+ORD-104151,,Priya Sharma,Hyderabad,Telangana,Electronics,Laptop Stand,2,899.0,0.0,UPI,Cancelled,
+ORD-106175,,Arjun Sharma,Chandigarh,Chandigarh,Sports,Yoga Mat,5,599.0,0.05,UPI,Delivered,4
+ORD-106374,2025-01-30,Ritesh Kumar,Mysuru,Karnataka,Sports,Yoga Mat,4,599.0,0.0,Card,Delivered,2
+ORD-104244,,Suresh Yadav,Bengaluru,Karnataka,Fashion,Running Shoes,1,1899.0,0.25,UPI,Delivered,
+ORD-105446,,Vivek Pillai,Mumbai,Maharashtra,Home & Kitchen,Non-stick Tawa,1,699.0,0.0,Card,Delivered,5
+ORD-104965,,Nandini Jain,Mumbai,Maharashtra,Fashion,Cotton Saree,5,1499.0,0.25,UPI,Delivered,5
+ORD-107099,,Arjun Rao,Nagpur,Maharashtra,Beauty,Sunscreen SPF 50,5,349.0,0.0,UPI,Delivered,4
+ORD-107589,,Shreya Naidu,Nagpur,Maharashtra,Sports,Yoga Mat,3,599.0,0.25,UPI,Cancelled,
+ORD-107560,,Keerthi Hegde,Delhi,Delhi,Fashion,Cotton T-shirt,1,399.0,0.0,UPI,Delivered,4
+ORD-104199,,Bhavna Chatterjee,Gurugram,Haryana,Electronics,Smart Watch,1,2499.0,0.0,Card,Delivered,4
+ORD-106999,,Nikhil Chatterjee,Kochi,Kerala,Beauty,Lip Balm,4,149.0,0.15,UPI,Delivered,4
+ORD-106638,,Lakshmi Chauhan,Pune,Maharashtra,Home & Kitchen,Double Bedsheet,1,899.0,0.0,UPI,Delivered,3
+ORD-105253,,Imran Chatterjee,Delhi,Delhi,Beauty,Lip Balm,2,749.0,0.0,UPI,Delivered,
+ORD-107114,2025-08-16,Lakshmi Khan,Chennai,Tamil Nadu,Sports,Badminton Racket,4,899.0,0.0,,Delivered,3
+ORD-107544,,Simran Iyer,Delhi,Delhi,Sports,Badminton Racket,3,899.0,0.25,UPI,Delivered,4
+ORD-106922,,Priya Khan,Delhi,Delhi,Electronics,Bluetooth Speaker,5,1799.0,0.0,UPI,Cancelled,
+ORD-106276,,Pallavi Joshi,Mysuru,Karnataka,Home & Kitchen,Non-stick Tawa,1,749.0,0.05,Net Banking,Delivered,
+ORD-105473,2025-02-23,Aditya Saxena,Thiruvananthapuram,Kerala,Fashion,Cotton T-shirt,1,399.0,0.25,UPI,Delivered,1
+ORD-107155,,Simran Sharma,Hyderabad,Telangana,Home & Kitchen,LED Desk Lamp,1,712.0,0.25,Cash on Delivery,Delivered,3
+ORD-106580,2025-07-16,Pallavi Gill,Mumbai,Maharashtra,Sports,Cricket Bat,1,1234.0,0.15,UPI,In Transit,
+ORD-104195,,Aanya Pillai,Mumbai,Maharashtra,Home & Kitchen,LED Desk Lamp,3,749.0,,UPI,Delivered,5
+ORD-107136,,Swati Rao,Pune,Maharashtra,Beauty,Sunscreen SPF 50,1,349.0,0.2,UPI,Delivered,5
+ORD-105863,,Priya Reddy,Hyderabad,Telangana,Books,Paperback Novel,4,269.0,0.1,Card,Delivered,5
+ORD-107120,,Riya Bhat,Pune,Maharashtra,Beauty,Sunscreen SPF 50,1,349.0,0.15,Cash on Delivery,Delivered,4
+ORD-104888,,Shreya Kumar,Chennai,Tamil Nadu,Books,Exam Guide,1,549.0,0.15,Cash on Delivery,Cancelled,
+ORD-105775,,Aditya Mishra,Kolkata,West Bengal,Electronics,Wireless Earbuds,4,1299.0,0.1,Net Banking,Delivered,4
+ORD-105258,,Sahil Verma,Bengaluru,Karnataka,Fashion,Cotton T-shirt,1,399.0,0.0,Card,Delivered,3
+ORD-105314,,Bharat Menon,Delhi,Delhi,Books,Notebook Pack of 6,1,249.0,0.25,Net Banking,Delivered,
+ORD-104785,,Priya Khan,Vadodara,Gujarat,Beauty,Face Wash,1,199.0,0.2,UPI,Delivered,5
+ORD-106269,,Ananya Naidu,Mumbai,Maharashtra,Sports,Cricket Bat,1,1299.0,0.2,UPI,Delivered,5
+ORD-104843,2025-01-01,Nandini Chatterjee,Kolkata,West Bengal,Sports,Yoga Mat,3,599.0,0.2,Net Banking,Delivered,5
+ORD-106857,2025-04-28,Ananya Hegde,Ahmedabad,Gujarat,Fashion,Cotton Kurta,2,719.0,0.0,UPI,Delivered,4
+ORD-106213,,Siddharth Das,Bhubaneswar,Odisha,Home & Kitchen,LED Desk Lamp,2,674.0,0.25,Cash on Delivery,Delivered,4
+ORD-104564,,Ritesh Mishra,Chennai,Tamil Nadu,Books,Story Book Set,1,699.0,0.0,Card,Delivered,5
+ORD-106908,,Suresh Thomas,Hyderabad,Telangana,Electronics,Bluetooth Speaker,3,1799.0,0.0,UPI,Delivered,
+ORD-104753,2025-01-01,Ritesh Rao,Pune,Maharashtra,Electronics,USB-C Cable,2,299.0,0.0,UPI,Cancelled,
+ORD-106446,,Naveen Das,Delhi,Delhi,Electronics,Bluetooth Speaker,1,1799.0,0.05,UPI,Delivered,5
+ORD-106271,,Simran Sinha,Delhi,Delhi,Fashion,Cotton Saree,1,1499.0,0.1,Net Banking,Delivered,5
+ORD-105543,,Priya Kapoor,Hyderabad,Telangana,Sports,Skipping Rope,1,199.0,0.15,Net Banking,Delivered,5
+ORD-107185,,Vikram Kapoor,Pune,Maharashtra,Home & Kitchen,LED Desk Lamp,1,749.0,0.05,Cash on Delivery,Delivered,4
+ORD-105461,,Sneha Gupta,Gurugram,Haryana,Fashion,Cotton T-shirt,2,399.0,0.0,UPI,Returned,1
+ORD-104819,,Aanya Saxena,Coimbatore,Tamil Nadu,Sports,Cricket Bat,3,1299.0,0.15,UPI,Cancelled,
+ORD-107419,,Suresh Thomas,Hyderabad,Telangana,Books,Exam Guide,1,549.0,0.05,Card,Delivered,
+ORD-107359,2025-07-14,Aditya Yadav,Hyderabad,Telangana,Books,Story Book Set,2,699.0,0.1,UPI,Delivered,3
+ORD-105346,,Sana Naidu,Kochi,Kerala,Fashion,Running Shoes,1,1899.0,0.25,Cash on Delivery,Cancelled,
+ORD-105233,,Ananya Sinha,Pune,Maharashtra,Electronics,Wireless Earbuds,2,1234.0,0.0,Cash on Delivery,Delivered,5
+ORD-106783,2025-10-22,Aditya Singh,Hyderabad,Telangana,Electronics,Laptop Stand,1,854.0,0.2,UPI,Delivered,
+ORD-106343,,Aditya Mishra,Mysuru,Karnataka,Beauty,Lip Balm,5,149.0,,Card,Delivered,4
+ORD-107030,,Vivek Fernandes,Delhi,Delhi,Sports,Badminton Racket,2,899.0,0.0,Net Banking,Delivered,5
+ORD-107080,2025-08-28,Gauri Chatterjee,Hyderabad,Telangana,Electronics,USB-C Cable,1,299.0,0.05,UPI,Delivered,4
+ORD-104447,,Vikram Mishra,Ahmedabad,Gujarat,Sports,Yoga Mat,2,569.0,0.0,UPI,Delivered,5
+ORD-104654,,Chitra Thomas,Hyderabad,Telangana,Sports,Skipping Rope,5,199.0,0.2,UPI,Delivered,5
+ORD-104718,,Arjun Iyer,Bengaluru,Karnataka,Fashion,Cotton T-shirt,1,399.0,0.1,UPI,Delivered,
+ORD-106346,,Sneha Gill,Thiruvananthapuram,Kerala,Fashion,Running Shoes,1,1899.0,0.15,Card,Delivered,3
+ORD-104576,,Harini Bansal,Mumbai,Maharashtra,Fashion,Cotton T-shirt,1,399.0,0.25,Card,Delivered,3
+ORD-104573,,Jaya Sinha,Lucknow,Uttar Pradesh,Books,Story Book Set,1,699.0,0.15,Card,Delivered,3
+ORD-105915,,Arjun Iyer,Kolkata,West Bengal,Electronics,Bluetooth Speaker,3,1799.0,0.1,Card,Delivered,
+ORD-106091,2025-02-15,Aarav Iyer,Bengaluru,Karnataka,Electronics,USB-C Cable,1,299.0,0.25,Net Banking,Delivered,5
+ORD-105972,,Harini Kulkarni,Chennai,Tamil Nadu,Books,Exam Guide,2,549.0,0.0,UPI,Delivered,2
+ORD-106305,2025-08-07,Varun Nair,,West Bengal,Electronics,Laptop Stand,5,809.0,0.1,Cash on Delivery,Returned,2
+ORD-105958,2025-07-08,Harsh Iyer,Mumbai,Maharashtra,Beauty,Face Wash,3,189.0,0.2,UPI,Delivered,
+ORD-107053,2025-10-12,Imran Shah,Chennai,Tamil Nadu,Electronics,Power Bank 10000mAh,2,999.0,0.2,Net Banking,Delivered,
+ORD-106315,,Ananya Banerjee,Mumbai,Maharashtra,Beauty,Face Wash,1,179.0,0.25,UPI,Returned,1
+ORD-105746,,Tanvi Thomas,Chandigarh,Chandigarh,Sports,Badminton Racket,2,899.0,0.2,Cash on Delivery,Delivered,3
+ORD-106302,,Chetan Patel,Indore,Madhya Pradesh,Fashion,Running Shoes,5,1899.0,0.1,UPI,Delivered,4
+ORD-105883,,Riya Gupta,Mumbai,Maharashtra,Electronics,Bluetooth Speaker,1,1799.0,0.0,UPI,Delivered,4
+ORD-107497,,Radhika Fernandes,Vadodara,Gujarat,Electronics,Wireless Earbuds,1,1169.0,0.0,UPI,Delivered,3
+ORD-104971,,Aditi Thomas,Kolkata,West Bengal,Fashion,Cotton Saree,3,1349.0,0.0,UPI,Cancelled,
+ORD-107026,2025-08-19,Priya Chatterjee,Jaipur,Rajasthan,Home & Kitchen,Pressure Cooker 3L,1,1599.0,0.1,Net Banking,Delivered,5
+ORD-105893,,Ananya Shah,Chennai,Tamil Nadu,Sports,Badminton Racket,2,899.0,0.05,UPI,Delivered,5
+ORD-106799,,Imran Kumar,Mumbai,Maharashtra,Sports,Yoga Mat,3,599.0,0.0,UPI,Delivered,5
+ORD-106151,,Vivek Sinha,Thiruvananthapuram,Kerala,Electronics,Laptop Stand,3,899.0,0.1,UPI,Delivered,
+ORD-105313,,Pooja Chatterjee,Kolkata,West Bengal,Beauty,Face Wash,4,199.0,0.15,UPI,Delivered,5
+ORD-106519,,Simran Sharma,Hyderabad,Telangana,Home & Kitchen,Pressure Cooker 3L,4,1599.0,0.0,Cash on Delivery,Delivered,4
+ORD-105025,,Pranav Rao,Gurugram,Haryana,Home & Kitchen,LED Desk Lamp,1,749.0,0.15,UPI,In Transit,
+ORD-104008,,Vikram Bhat,Ahmedabad,Gujarat,Beauty,Face Wash,1,199.0,0.25,UPI,Delivered,3
+ORD-104687,2025-11-02,Farah Kulkarni,Jaipur,Rajasthan,Electronics,USB-C Cable,1,299.0,0.1,Net Banking,Delivered,
+ORD-106117,,Vaishnavi Patel,Bengaluru,Karnataka,Electronics,Smart Watch,2,2499.0,0.0,UPI,Cancelled,
+ORD-107607,2025-06-19,Mehak Agarwal,Delhi,Delhi,Beauty,Hair Oil,1,249.0,0.0,Net Banking,Delivered,
+ORD-104230,,Imran Thomas,Delhi,Delhi,Sports,Yoga Mat,1,539.0,0.0,Card,Delivered,5
+ORD-107452,,Tarun Reddy,Nagpur,Maharashtra,Beauty,Hair Oil,2,249.0,0.05,Card,Returned,2
+ORD-105113,,Vikram Singh,Mumbai,Maharashtra,Fashion,Cotton T-shirt,2,399.0,0.2,UPI,Delivered,5
+ORD-104540,,Zoya Agarwal,Pune,Maharashtra,Electronics,Bluetooth Speaker,1,1799.0,0.1,Card,Delivered,
+ORD-106927,,Jatin Pillai,Gurugram,Haryana,Books,Exam Guide,1,522.0,0.2,Net Banking,Delivered,5
+ORD-105733,,Jatin Jain,Kolkata,West Bengal,Home & Kitchen,Non-stick Tawa,1,699.0,0.15,UPI,Cancelled,
+ORD-106401,,Kunal Agarwal,Nagpur,Maharashtra,Electronics,Wireless Earbuds,1,1299.0,0.1,Card,Delivered,5
+ORD-106615,,Vivek Das,Mumbai,Maharashtra,Home & Kitchen,Steel Water Bottle,5,449.0,0.1,Net Banking,In Transit,
+ORD-107309,,Naveen Khan,Kolkata,West Bengal,Electronics,Bluetooth Speaker,2,1799.0,0.15,UPI,Delivered,5
+ORD-107172,,Vivek Yadav,Pune,Maharashtra,Fashion,Cotton T-shirt,5,399.0,0.0,UPI,Delivered,4
+ORD-106120,,Jaya Banerjee,Coimbatore,Tamil Nadu,Sports,Skipping Rope,3,199.0,0.0,Card,Delivered,5
+ORD-105768,,Neha Mishra,Delhi,Delhi,Beauty,Face Wash,1,199.0,0.0,Card,Delivered,
+ORD-106524,,Aarav Mishra,Chandigarh,Chandigarh,Fashion,Denim Jeans,2,1199.0,0.15,Cash on Delivery,Cancelled,
+ORD-106774,,Arnav Das,Bengaluru,Karnataka,Beauty,Hair Oil,2,249.0,0.1,Card,Delivered,3
+ORD-104935,2025-01-18,Suresh Shah,Delhi,Delhi,Beauty,Lip Balm,1,149.0,0.0,Cash on Delivery,Delivered,5
+ORD-106911,2025-12-20,Manish Khan,Hyderabad,Telangana,Beauty,Sunscreen SPF 50,4,332.0,0.1,UPI,Delivered,4
+ORD-104111,,Lakshmi Bansal,Chennai,Tamil Nadu,Electronics,USB-C Cable,2,284.0,0.0,UPI,Delivered,
+ORD-105059,,Anjali Verma,Chennai,Tamil Nadu,Fashion,Denim Jeans,1,1139.0,0.0,UPI,Delivered,5
+ORD-107427,2025-07-29,Shreya Sharma,Pune,Maharashtra,Electronics,Bluetooth Speaker,1,1709.0,,Cash on Delivery,Delivered,2
+ORD-104708,2025-11-12,Pranav Iyer,Bengaluru,Karnataka,Fashion,Cotton Kurta,3,799.0,0.0,Cash on Delivery,Cancelled,
+ORD-107103,,Kunal Rao,Mysuru,Karnataka,Home & Kitchen,Pressure Cooker 3L,2,1599.0,0.0,UPI,Delivered,
+ORD-107062,,Bhavna Joshi,Lucknow,Uttar Pradesh,Home & Kitchen,Non-stick Tawa,3,699.0,0.1,UPI,Delivered,3
+ORD-105499,,Sneha Pillai,Hyderabad,Telangana,Electronics,Power Bank 10000mAh,1,899.0,0.2,UPI,Delivered,3
+ORD-105660,,Divya Chatterjee,Vadodara,Gujarat,Fashion,Cotton Saree,1,1499.0,0.1,Net Banking,In Transit,
+ORD-104165,,Ananya Menon,Jaipur,Rajasthan,Electronics,Smart Watch,4,2499.0,0.1,Cash on Delivery,Delivered,5
+ORD-104906,,Gauri Agarwal,Hyderabad,Telangana,Home & Kitchen,LED Desk Lamp,4,749.0,0.0,UPI,Returned,2
+ORD-104860,,Shreya Menon,Jaipur,Rajasthan,Beauty,Lip Balm,1,149.0,0.05,UPI,Delivered,5
+ORD-106623,,Naveen Gupta,Mumbai,Maharashtra,Sports,Badminton Racket,1,899.0,0.0,Cash on Delivery,Delivered,5
+ORD-104657,,Kunal Khan,Nagpur,Maharashtra,Electronics,Smart Watch,1,2499.0,0.05,Cash on Delivery,In Transit,
+ORD-106083-DUP2,,Ishita Banerjee,Chandigarh,Chandigarh,Home & Kitchen,Pressure Cooker 3L,1,1599.0,0.05,UPI,Delivered,5
+ORD-105162,2025-06-11,Neha Yadav,Mysuru,Karnataka,Books,Story Book Set,1,699.0,0.0,UPI,Delivered,5
+ORD-106404,,Pallavi Fernandes,Kochi,Kerala,Fashion,Denim Jeans,4,1079.0,0.1,UPI,Delivered,
+ORD-105170,2025-05-25,Tanvi Agarwal,Hyderabad,Telangana,Electronics,Laptop Stand,1,899.0,0.0,Card,Delivered,
+ORD-105056,,Arjun Chauhan,Chennai,Tamil Nadu,Fashion,Denim Jeans,2,1199.0,0.15,Card,Delivered,5
+ORD-104580,2025-10-13,Gauri Nair,Bengaluru,Karnataka,Books,Paperback Novel,1,299.0,0.1,Cash on Delivery,Delivered,4
+ORD-104706,2025-10-02,Zoya Bansal,Bengaluru,Karnataka,Electronics,Power Bank 10000mAh,1,999.0,0.15,Card,Delivered,5
+ORD-107164,,Dhruv Fernandes,Bengaluru,Karnataka,Home & Kitchen,Steel Water Bottle,1,449.0,0.0,Cash on Delivery,Delivered,2
+ORD-105442,2025-07-17,Ritesh Banerjee,Lucknow,Uttar Pradesh,Home & Kitchen,Non-stick Tawa,1,629.0,0.15,Card,Delivered,
+ORD-105702,,Rohan Singh,Pune,Maharashtra,Fashion,Cotton Saree,1,1349.0,0.1,UPI,Delivered,3
+ORD-104349,,Sana Pillai,Pune,Maharashtra,Home & Kitchen,Steel Water Bottle,2,449.0,0.05,Card,Delivered,4
+ORD-106845,,Naina Hegde,Kochi,Kerala,Sports,Yoga Mat,2,599.0,0.1,UPI,Delivered,4
+ORD-105960,,Keerthi Sharma,Ahmedabad,Gujarat,Books,Exam Guide,2,549.0,,UPI,Delivered,4
+ORD-107118,,Nikhil Menon,Mumbai,Maharashtra,Electronics,Power Bank 10000mAh,1,999.0,0.05,UPI,Delivered,5
+ORD-107460,,Kunal Bansal,Bengaluru,Karnataka,Beauty,Hair Oil,1,249.0,0.25,UPI,Delivered,4
+ORD-106499,,Tanvi Kumar,Jaipur,Rajasthan,Electronics,Wireless Earbuds,1,1299.0,0.0,Card,Delivered,
+ORD-107174,,Chetan Yadav,Indore,Madhya Pradesh,Electronics,Laptop Stand,1,899.0,0.1,UPI,Cancelled,
+ORD-104360,,Naina Kapoor,Thiruvananthapuram,Kerala,Sports,Cricket Bat,2,1234.0,0.0,Cash on Delivery,Delivered,3
+ORD-106680,,Arnav Gupta,Ahmedabad,Gujarat,Home & Kitchen,LED Desk Lamp,4,712.0,0.2,UPI,In Transit,
+ORD-107191,,Riya Kulkarni,Nagpur,Maharashtra,Sports,Yoga Mat,5,599.0,0.0,Card,Delivered,4
+ORD-107221,,Meera Banerjee,Pune,Maharashtra,Beauty,Hair Oil,1,249.0,0.1,UPI,In Transit,
+ORD-104188,,Bhavna Menon,Coimbatore,Tamil Nadu,Fashion,Cotton T-shirt,2,399.0,0.1,Cash on Delivery,Delivered,3
+ORD-107581,,Swati Joshi,Pune,Maharashtra,Sports,Cricket Bat,5,1299.0,0.0,UPI,Delivered,1
+ORD-105360,2025-01-15,Kabir Pillai,Bengaluru,Karnataka,Sports,Yoga Mat,1,599.0,0.05,Card,Delivered,4
+ORD-105547,,Divya Sharma,Jaipur,Rajasthan,Fashion,Cotton Kurta,2,799.0,0.2,Net Banking,Delivered,4
+ORD-105710,2025-02-05,Sahil Chatterjee,Ahmedabad,Gujarat,Fashion,Cotton T-shirt,5,399.0,0.1,UPI,Delivered,5
+ORD-104669,2025-12-05,Arnav Saxena,Chennai,Tamil Nadu,Home & Kitchen,Double Bedsheet,2,899.0,0.0,Card,Delivered,1
+ORD-105841,,Sneha Khan,Mumbai,Maharashtra,Beauty,Face Wash,3,199.0,0.0,UPI,Delivered,4
+ORD-104663,2025-01-23,Pooja Reddy,Gurugram,Haryana,Fashion,Denim Jeans,2,1199.0,0.05,Cash on Delivery,Delivered,
+ORD-106200,2025-02-08,Bhavna Bhat,Jaipur,Rajasthan,Books,Exam Guide,3,549.0,0.05,UPI,Delivered,5
+ORD-107308,,Farah Bhat,Delhi,Delhi,Electronics,Wireless Earbuds,1,1299.0,0.0,UPI,Delivered,4
+ORD-104156,2025-12-22,Pallavi Yadav,Bengaluru,Karnataka,Beauty,Face Wash,3,189.0,0.1,Cash on Delivery,Delivered,
+ORD-107422,,Sana Chauhan,Coimbatore,Tamil Nadu,Electronics,Bluetooth Speaker,1,1799.0,0.2,UPI,Delivered,
+ORD-105456,,Yash Reddy,Bengaluru,Karnataka,Fashion,Running Shoes,2,1899.0,0.2,UPI,Delivered,5
+ORD-107564,2025-02-12,Pooja Pillai,Chennai,Tamil Nadu,Electronics,Power Bank 10000mAh,1,999.0,0.0,Card,Delivered,5
+ORD-107232,,Sneha Verma,Chennai,Tamil Nadu,Electronics,Power Bank 10000mAh,2,999.0,0.0,UPI,Delivered,4
+ORD-104466,2025-12-31,Ishita Kulkarni,Delhi,Delhi,Fashion,Cotton Saree,1,1499.0,0.25,Cash on Delivery,Delivered,3
+ORD-107008,,Ishita Singh,Gurugram,Haryana,Sports,Badminton Racket,1,899.0,0.25,Card,Delivered,
+ORD-105801,,Sahil Singh,Delhi,Delhi,Sports,Yoga Mat,2,539.0,0.05,Card,Delivered,
+ORD-106882,2025-10-15,Tarun Desai,Chennai,Tamil Nadu,Fashion,Cotton Saree,5,1499.0,0.1,UPI,Delivered,
+ORD-104744,2025-03-14,Aanya Rao,Hyderabad,Telangana,Sports,Skipping Rope,2,199.0,0.1,Cash on Delivery,Delivered,
+ORD-105324,2025-05-16,Pooja Hegde,Nagpur,Maharashtra,Home & Kitchen,Double Bedsheet,1,899.0,0.1,Card,Delivered,5
+ORD-107392,,Nikhil Hegde,Kolkata,West Bengal,Fashion,Running Shoes,2,1899.0,0.0,Card,Delivered,5
+ORD-107431,,Sneha Pillai,Kolkata,West Bengal,Electronics,Laptop Stand,5,899.0,0.25,Card,Delivered,4
+ORD-105628,,Rahul Saxena,Delhi,Delhi,Electronics,USB-C Cable,1,299.0,0.0,UPI,Delivered,3
+ORD-106103,,Sanjay Chauhan,Chennai,Tamil Nadu,Sports,Skipping Rope,1,199.0,0.1,UPI,Delivered,3
+ORD-104353,,Mohit Joshi,Coimbatore,Tamil Nadu,Electronics,USB-C Cable,1,299.0,0.05,UPI,Delivered,5
+ORD-106366,2025-09-08,Amit Singh,Delhi,Delhi,Fashion,Cotton T-shirt,1,399.0,0.0,UPI,Delivered,4
+ORD-105884,,Rahul Das,Chennai,Tamil Nadu,Sports,Skipping Rope,5,749.0,0.0,UPI,Delivered,4
+ORD-106892,,Karan Kapoor,Mumbai,Maharashtra,Fashion,Running Shoes,2,1899.0,0.2,UPI,Delivered,
+ORD-107509,2025-11-17,Varun Sinha,Hyderabad,Telangana,Beauty,Lip Balm,1,149.0,0.0,Card,Delivered,
+ORD-104875,,Kavya Gupta,Mumbai,Maharashtra,Beauty,Face Wash,3,199.0,0.05,Cash on Delivery,Delivered,5
+ORD-107259,2025-06-08,Kavya Naidu,Mysuru,Karnataka,Fashion,Cotton Kurta,3,749.0,0.1,UPI,Returned,5
+ORD-105145,,Keerthi Bansal,Chennai,Tamil Nadu,Home & Kitchen,Non-stick Tawa,2,699.0,0.1,Card,Delivered,3
+ORD-106284,,Ishita Yadav,Chennai,Tamil Nadu,Books,Notebook Pack of 6,1,249.0,0.1,Card,Returned,2
+ORD-106669,,Siddharth Patel,Bengaluru,Karnataka,Electronics,Bluetooth Speaker,5,1799.0,0.2,,Delivered,
+ORD-104601,,Mehak Menon,Delhi,Delhi,Electronics,Power Bank 10000mAh,2,899.0,0.0,Card,Delivered,
+ORD-105790,2025-04-16,Abhishek Joshi,Ahmedabad,Gujarat,Home & Kitchen,Non-stick Tawa,3,699.0,0.1,Cash on Delivery,Delivered,5
+ORD-107145,,Meera Kulkarni,Jaipur,Rajasthan,Sports,Cricket Bat,1,1299.0,0.0,Net Banking,Delivered,3
+ORD-107557,2025-09-29,Nikhil Sinha,Mumbai,Maharashtra,Books,Notebook Pack of 6,2,249.0,0.0,Cash on Delivery,Cancelled,
+ORD-106263,,Vivek Joshi,Lucknow,Uttar Pradesh,Fashion,Cotton T-shirt,5,359.0,0.2,UPI,Delivered,4
+ORD-106886,,Aarav Banerjee,Bengaluru,Karnataka,Fashion,Cotton Saree,2,1499.0,0.0,Card,Delivered,4
+ORD-105516,,Suresh Naidu,Hyderabad,Telangana,Sports,Skipping Rope,1,199.0,0.15,UPI,Delivered,5
+ORD-105045,,Imran Jain,Gurugram,Haryana,Beauty,Sunscreen SPF 50,1,349.0,0.0,Cash on Delivery,Cancelled,
+ORD-107150,2025-01-28,Deepa Hegde,Hyderabad,Telangana,Books,Exam Guide,1,549.0,0.15,Cash on Delivery,Delivered,5
+ORD-105022,,Rohan Jain,Hyderabad,Telangana,Books,Notebook Pack of 6,2,249.0,0.0,Net Banking,Delivered,
+ORD-105846,,Divya Singh,Delhi,Delhi,Sports,Badminton Racket,1,899.0,0.1,UPI,Delivered,4
+ORD-104463,,Abhishek Khan,Chandigarh,Chandigarh,Home & Kitchen,LED Desk Lamp,1,749.0,0.05,Card,Delivered,4
+ORD-107454,,Arjun Reddy,Mumbai,Maharashtra,Home & Kitchen,Steel Water Bottle,1,449.0,0.1,UPI,Delivered,5
+ORD-106490,,Aanya Menon,Bengaluru,Karnataka,Beauty,Hair Oil,2,224.0,0.1,Net Banking,Delivered,4
+ORD-104231,,Sanjay Hegde,Jaipur,Rajasthan,Books,Paperback Novel,1,299.0,0.2,UPI,Delivered,5
+ORD-104862,2025-11-08,Manish Kumar,Delhi,Delhi,Books,Exam Guide,2,549.0,0.1,UPI,Delivered,
+ORD-104967,2025-08-14,Sneha Hegde,Hyderabad,Telangana,Electronics,Smart Watch,1,2499.0,0.05,UPI,Delivered,3
+ORD-106693,,Deepa Joshi,Chennai,Tamil Nadu,Sports,Cricket Bat,4,1299.0,0.0,Cash on Delivery,Delivered,3
+ORD-106871,,Shreya Jain,Bengaluru,Karnataka,Fashion,Cotton T-shirt,3,399.0,0.0,Cash on Delivery,Delivered,5
+ORD-106607,,Priya Shah,Bengaluru,Karnataka,Home & Kitchen,Steel Water Bottle,1,404.0,0.15,Card,Delivered,3
+ORD-104246,,Neha Fernandes,,Tamil Nadu,Fashion,Cotton Saree,5,1349.0,0.0,Net Banking,Delivered,
+ORD-106590,,Zoya Banerjee,Chandigarh,Chandigarh,Electronics,USB-C Cable,1,299.0,0.0,Cash on Delivery,Delivered,4
+ORD-105393,2025-04-04,Radhika Hegde,Delhi,Delhi,Beauty,Face Wash,4,189.0,0.0,UPI,Delivered,5
+ORD-106610,,Sahil Gupta,Ahmedabad,Gujarat,Fashion,Cotton T-shirt,4,399.0,0.1,Card,Delivered,5
+ORD-106472,,Ritesh Kulkarni,Hyderabad,Telangana,Sports,Cricket Bat,1,1299.0,0.05,Card,Delivered,
+ORD-104807,,Kabir Verma,Delhi,Delhi,Fashion,Cotton Kurta,5,799.0,0.1,UPI,Delivered,
+ORD-106521,2025-08-09,Arnav Fernandes,Mumbai,Maharashtra,Electronics,Power Bank 10000mAh,5,999.0,0.05,UPI,Delivered,4
+ORD-105000,,Deepa Sharma,Chennai,Tamil Nadu,Books,Story Book Set,1,699.0,0.2,Card,Delivered,5
+ORD-106214,,Gaurav Kumar,Indore,Madhya Pradesh,Home & Kitchen,Pressure Cooker 3L,1,1519.0,0.1,Card,Delivered,4
+ORD-105412,,Shreya Chatterjee,Lucknow,Uttar Pradesh,Beauty,Sunscreen SPF 50,2,314.0,0.05,UPI,Delivered,5
+ORD-104098,2025-04-13,Radhika Desai,Delhi,Delhi,Books,Story Book Set,4,699.0,0.0,Card,Delivered,5
+ORD-106808,,Gaurav Bansal,Indore,Madhya Pradesh,Sports,Cricket Bat,5,1299.0,0.15,UPI,In Transit,
+ORD-105239,,Keerthi Das,Ahmedabad,Gujarat,Electronics,Power Bank 10000mAh,2,999.0,0.05,UPI,Delivered,4
+ORD-105740,,Divya Gill,Kolkata,West Bengal,Home & Kitchen,Double Bedsheet,3,899.0,,UPI,Delivered,
+ORD-105147,,Ananya Pillai,Kolkata,West Bengal,Fashion,Denim Jeans,2,1199.0,0.15,UPI,Delivered,4
+ORD-106485,,Deepak Agarwal,Pune,Maharashtra,Electronics,Bluetooth Speaker,1,1799.0,0.1,Card,Delivered,4
+ORD-107544-DUP2,,Abhishek Joshi,Chennai,Tamil Nadu,Electronics,USB-C Cable,2,299.0,0.0,UPI,Delivered,4
+ORD-107295,,Kabir Agarwal,Gurugram,Haryana,Home & Kitchen,LED Desk Lamp,5,712.0,0.1,Card,Delivered,4
+ORD-107561,,Dhruv Rao,Mumbai,Maharashtra,Sports,Cricket Bat,4,1299.0,0.2,Card,Delivered,4
+ORD-105135,2025-02-21,Aditi Reddy,Mumbai,Maharashtra,Home & Kitchen,Double Bedsheet,2,899.0,0.05,Cash on Delivery,Delivered,1
+ORD-104267,2025-04-21,Pooja Shah,Bengaluru,Karnataka,Fashion,Running Shoes,3,1899.0,0.1,UPI,Delivered,5
+ORD-106586,,Mehak Nair,Delhi,Delhi,Books,Story Book Set,4,699.0,0.2,Card,Delivered,3
+ORD-105803,2025-04-15,Abhishek Thomas,Chennai,Tamil Nadu,Home & Kitchen,Steel Water Bottle,1,449.0,0.2,Card,Delivered,5
+ORD-104640,,Chitra Sharma,Chennai,Tamil Nadu,Fashion,Cotton Kurta,3,799.0,0.0,UPI,Returned,3
+ORD-104998,,Zoya Yadav,Mumbai,Maharashtra,Electronics,Wireless Earbuds,1,1299.0,0.1,UPI,In Transit,
+ORD-104401,2025-01-21,Mehak Hegde,Ahmedabad,Gujarat,Beauty,Hair Oil,4,249.0,0.0,UPI,Delivered,3
+ORD-105038,,Jaya Singh,Thiruvananthapuram,Kerala,Electronics,Smart Watch,2,2499.0,0.15,Cash on Delivery,Delivered,5
+ORD-107084,2025-09-11,Aarav Bansal,Ahmedabad,Gujarat,Electronics,USB-C Cable,3,299.0,0.0,UPI,Delivered,4
+ORD-104021,,Shreya Saxena,Chennai,Tamil Nadu,Beauty,Hair Oil,4,249.0,0.0,Net Banking,Delivered,
+ORD-106763,,Aditi Banerjee,Hyderabad,Telangana,Beauty,Hair Oil,2,249.0,0.1,UPI,Delivered,3
+ORD-104961,2025-06-24,Vikram Verma,Bengaluru,Karnataka,Electronics,Smart Watch,1,2499.0,0.05,Card,Delivered,1
+ORD-107268,,Karan Banerjee,Thiruvananthapuram,Kerala,Electronics,Wireless Earbuds,2,1234.0,0.0,Net Banking,In Transit,
+ORD-104562,,Sahil Kumar,Pune,Maharashtra,Electronics,Smart Watch,1,2499.0,0.25,UPI,Delivered,4
+ORD-105903,,Aditi Iyer,Gurugram,Haryana,Books,Notebook Pack of 6,1,249.0,0.0,Card,Delivered,
+ORD-105658,,Lakshmi Fernandes,Lucknow,Uttar Pradesh,Electronics,Bluetooth Speaker,2,1799.0,0.1,UPI,Returned,3
+ORD-104914,,Vaishnavi Shah,Mumbai,Maharashtra,Books,Exam Guide,1,549.0,0.0,Card,Delivered,3
+ORD-104093,,Pranav Saxena,Bhubaneswar,Odisha,Sports,Cricket Bat,1,1299.0,0.25,UPI,Delivered,4
+ORD-107284,,Divya Singh,Delhi,Delhi,Electronics,USB-C Cable,1,299.0,0.1,Card,Delivered,4
+ORD-106052,2025-07-22,Vivek Pillai,Gurugram,Haryana,Beauty,Face Wash,2,199.0,0.25,UPI,Delivered,4
+ORD-106388,2025-07-22,Tarun Rao,Ahmedabad,Gujarat,Sports,Skipping Rope,2,179.0,0.0,Card,Delivered,3
+ORD-107335,2025-03-08,Deepak Bhat,Jaipur,Rajasthan,Home & Kitchen,Steel Water Bottle,1,427.0,0.2,Card,In Transit,
+ORD-104720,,Nikhil Das,Pune,Maharashtra,Books,Paperback Novel,1,299.0,0.0,Card,Delivered,4
+ORD-104201,,Vaishnavi Kulkarni,Delhi,Delhi,Home & Kitchen,Double Bedsheet,2,854.0,0.0,Card,Delivered,2
+ORD-104523,2025-10-01,Kunal Kulkarni,Thiruvananthapuram,Kerala,Fashion,Running Shoes,2,1899.0,0.0,UPI,Delivered,1
+ORD-106300,2025-03-20,Suresh Verma,Chennai,Tamil Nadu,Home & Kitchen,Double Bedsheet,5,899.0,0.25,Cash on Delivery,Delivered,4
+ORD-104737,,Radhika Kulkarni,Pune,Maharashtra,Fashion,Running Shoes,1,1899.0,0.0,UPI,Returned,
+ORD-104168,,Arnav Pillai,Pune,Maharashtra,Fashion,Denim Jeans,2,1199.0,0.0,Card,Delivered,5
+ORD-105892,2025-09-26,Aanya Mishra,Nagpur,Maharashtra,Home & Kitchen,Pressure Cooker 3L,3,1599.0,0.05,Net Banking,Delivered,4
+ORD-105749,,Keerthi Yadav,Kochi,Kerala,Electronics,Power Bank 10000mAh,1,999.0,0.0,UPI,Returned,
+ORD-107207,2025-07-17,Amit Khan,Chennai,Tamil Nadu,Home & Kitchen,LED Desk Lamp,1,674.0,0.1,UPI,Delivered,3
+ORD-104436,,Sana Thomas,Lucknow,Uttar Pradesh,Home & Kitchen,Steel Water Bottle,1,449.0,0.15,Cash on Delivery,Delivered,
+ORD-104270,,Jaya Agarwal,Pune,Maharashtra,Electronics,Laptop Stand,4,809.0,0.1,Net Banking,Cancelled,
+ORD-105176,2025-12-05,Varun Desai,Chennai,Tamil Nadu,Home & Kitchen,Pressure Cooker 3L,3,1599.0,0.0,UPI,Delivered,
+ORD-107361,,Kabir Rao,Pune,Maharashtra,Sports,Cricket Bat,4,1299.0,0.05,UPI,Delivered,
+ORD-106046,,Varun Desai,Thiruvananthapuram,Kerala,Fashion,Denim Jeans,2,1199.0,0.2,Net Banking,Delivered,
+ORD-104931,,Anjali Gill,Pune,Maharashtra,Home & Kitchen,Non-stick Tawa,1,629.0,0.25,UPI,Delivered,4
+ORD-105079,2025-01-30,Simran Kumar,Mumbai,Maharashtra,Beauty,Face Wash,1,199.0,0.1,UPI,In Transit,
+ORD-107591,2025-06-28,Keerthi Hegde,Bengaluru,Karnataka,Electronics,Wireless Earbuds,1,1299.0,0.15,UPI,Delivered,2
+ORD-107229,,Tarun Nair,Pune,Maharashtra,Sports,Badminton Racket,1,899.0,0.2,UPI,Delivered,
+ORD-105128,,Arnav Yadav,Hyderabad,Telangana,Beauty,Lip Balm,1,134.0,0.0,Card,Delivered,5
+ORD-104731,2025-09-21,Bhavna Das,Pune,Maharashtra,Beauty,Face Wash,5,189.0,0.1,UPI,Delivered,2
+ORD-107369,,Sanjay Menon,Coimbatore,Tamil Nadu,Electronics,Bluetooth Speaker,2,1799.0,0.0,Card,Delivered,1
+ORD-104261,2025-02-05,Amit Shah,Kochi,Kerala,Electronics,USB-C Cable,1,299.0,0.1,Cash on Delivery,Delivered,4
+ORD-104644,2025-05-21,Lakshmi Banerjee,Jaipur,Rajasthan,Home & Kitchen,Pressure Cooker 3L,2,1519.0,0.25,UPI,In Transit,
+ORD-105332,,Deepak Verma,Bengaluru,Karnataka,Beauty,Hair Oil,1,249.0,,Cash on Delivery,Delivered,4
+ORD-104520,2025-08-27,Karan Saxena,Mumbai,Maharashtra,Fashion,Running Shoes,5,1899.0,0.05,UPI,Delivered,4
+ORD-107619,,Deepak Chatterjee,Gurugram,Haryana,Books,Notebook Pack of 6,1,249.0,0.0,Net Banking,Cancelled,
+ORD-105277,,Manish Chatterjee,Delhi,Delhi,Home & Kitchen,Steel Water Bottle,4,449.0,0.2,Card,Delivered,2
+ORD-107257,,Swati Jain,Bengaluru,Karnataka,Fashion,Cotton Kurta,3,799.0,0.0,Card,Delivered,5
+ORD-104356,2025-08-30,Harini Shah,Bengaluru,Karnataka,Sports,Skipping Rope,1,199.0,0.25,UPI,Delivered,3
+ORD-104357,,Simran Das,Chandigarh,Chandigarh,Sports,Yoga Mat,5,599.0,0.1,UPI,Delivered,5
+ORD-106996,2025-07-18,Sana Pillai,Jaipur,Rajasthan,Electronics,Power Bank 10000mAh,3,999.0,0.0,UPI,Delivered,5
+ORD-106853,,Aarav Gill,Chennai,Tamil Nadu,Home & Kitchen,Pressure Cooker 3L,5,749.0,0.1,Card,Delivered,5
+ORD-104001,,Jatin Saxena,Delhi,Delhi,Electronics,Power Bank 10000mAh,3,999.0,0.1,,Delivered,3
+ORD-105183,,Vaishnavi Mishra,Chennai,Tamil Nadu,Fashion,Denim Jeans,1,1199.0,0.1,Cash on Delivery,Delivered,4
+ORD-105203,,Nikhil Kapoor,Chennai,Tamil Nadu,Fashion,Running Shoes,2,1899.0,0.0,UPI,Delivered,1
+ORD-105214,2025-08-23,Naina Jain,Hyderabad,Telangana,Electronics,Wireless Earbuds,2,1299.0,0.15,UPI,Delivered,
+ORD-106988,,Sanjay Rao,Chennai,Tamil Nadu,Electronics,Laptop Stand,1,809.0,0.1,Cash on Delivery,Returned,3
+ORD-106790,,Kunal Patel,Bengaluru,Karnataka,Beauty,Lip Balm,3,149.0,0.1,,Cancelled,
+ORD-104486,,Ananya Pillai,Bengaluru,Karnataka,Electronics,Smart Watch,4,2499.0,0.2,UPI,Delivered,3
+ORD-106497,,Priya Gill,Delhi,Delhi,Electronics,Smart Watch,3,2499.0,0.2,UPI,Delivered,5
+ORD-104344,,Ananya Banerjee,Nagpur,Maharashtra,Electronics,USB-C Cable,1,284.0,0.15,Net Banking,Delivered,4
+ORD-106011,,Karan Naidu,Delhi,Delhi,Electronics,Bluetooth Speaker,5,1799.0,0.15,Cash on Delivery,Returned,1
+ORD-104451,,Shreya Das,Delhi,Delhi,Fashion,Cotton Saree,4,1499.0,0.0,UPI,In Transit,
+ORD-106617,2025-02-16,Aanya Rao,Lucknow,Uttar Pradesh,Beauty,Hair Oil,2,224.0,,UPI,Delivered,
+ORD-106570,,Jaya Khan,Coimbatore,Tamil Nadu,Beauty,Sunscreen SPF 50,1,349.0,0.05,UPI,Delivered,
+ORD-105685,2025-05-26,Sneha Fernandes,Chennai,Tamil Nadu,Electronics,Power Bank 10000mAh,1,999.0,0.0,,Delivered,2
+ORD-105105,,Ritesh Jain,Chennai,Tamil Nadu,Books,Exam Guide,3,549.0,0.1,Card,Delivered,
+ORD-105630,2025-11-23,Farhan Gupta,Bengaluru,Karnataka,Books,Exam Guide,1,549.0,0.1,Cash on Delivery,Delivered,4
+ORD-105431,2025-10-08,Naina Kumar,Gurugram,Haryana,Fashion,Running Shoes,2,1899.0,0.1,Net Banking,Delivered,
+ORD-105597,,Varun Thomas,Coimbatore,Tamil Nadu,Home & Kitchen,Double Bedsheet,3,899.0,0.1,Cash on Delivery,Delivered,2
+ORD-105877,2025-04-21,Aarav Reddy,Delhi,Delhi,Electronics,Wireless Earbuds,4,1234.0,0.25,Cash on Delivery,Returned,2
+ORD-105537,,Vaishnavi Kapoor,Bengaluru,Karnataka,Home & Kitchen,LED Desk Lamp,3,749.0,0.0,Cash on Delivery,Delivered,4
+ORD-106627,2025-09-20,Chitra Gupta,Hyderabad,Telangana,Electronics,Smart Watch,2,2499.0,0.0,Card,Delivered,4
+ORD-106585,,Harini Verma,Bhubaneswar,Odisha,Books,Story Book Set,2,699.0,0.1,UPI,Delivered,5
+ORD-104216,,Imran Bhat,Mumbai,Maharashtra,Beauty,Hair Oil,1,224.0,0.0,Card,Delivered,
+ORD-106635,,Gaurav Nair,Hyderabad,Telangana,Books,Exam Guide,2,549.0,0.15,UPI,In Transit,
+ORD-106423,2025-03-07,Lakshmi Jain,Bengaluru,Karnataka,Fashion,Cotton Saree,3,749.0,0.0,UPI,Delivered,5
+ORD-104776,,Vivek Thomas,Thiruvananthapuram,Kerala,Electronics,Power Bank 10000mAh,1,999.0,,UPI,Returned,
+ORD-105873,,Neha Das,Pune,Maharashtra,Home & Kitchen,Steel Water Bottle,2,449.0,0.0,Card,Cancelled,
+ORD-106478,2025-08-09,Anjali Bansal,Indore,Madhya Pradesh,Fashion,Cotton Saree,1,1349.0,0.0,Cash on Delivery,Delivered,1
+ORD-104704,,Dhruv Das,Mumbai,Maharashtra,Electronics,Power Bank 10000mAh,1,899.0,0.0,UPI,In Transit,
+ORD-104407,2025-12-20,Imran Chauhan,Thiruvananthapuram,Kerala,Home & Kitchen,Pressure Cooker 3L,4,1599.0,0.05,Card,Delivered,
+ORD-105850,,Aarav Gupta,Pune,Maharashtra,Sports,Cricket Bat,1,1299.0,0.0,UPI,Delivered,5
+ORD-105548,,Jatin Joshi,Hyderabad,Telangana,Beauty,Sunscreen SPF 50,1,349.0,0.0,UPI,Delivered,2
+ORD-106852,,Aditya Kulkarni,Chennai,Tamil Nadu,Electronics,Wireless Earbuds,3,1299.0,0.1,Net Banking,In Transit,
+ORD-106509,,Pooja Gupta,Delhi,Delhi,Fashion,Cotton T-shirt,4,359.0,0.0,Net Banking,Delivered,
+ORD-106408,,Tanvi Naidu,Gurugram,Haryana,Books,Notebook Pack of 6,2,249.0,0.15,Net Banking,Returned,3
+ORD-106554,2025-10-06,Divya Reddy,Ahmedabad,Gujarat,Home & Kitchen,Pressure Cooker 3L,4,1519.0,0.2,Card,Delivered,
+ORD-106428,,Pooja Banerjee,Pune,Maharashtra,Electronics,Smart Watch,5,2499.0,0.0,Cash on Delivery,Delivered,4
+ORD-107303,,Dhruv Fernandes,Lucknow,Uttar Pradesh,Electronics,USB-C Cable,1,284.0,0.15,Cash on Delivery,Delivered,5
+ORD-105503,2025-02-01,Pallavi Kulkarni,Kochi,Kerala,Electronics,Power Bank 10000mAh,5,999.0,0.15,Card,Returned,4
+ORD-105616,,Lakshmi Nair,Mumbai,Maharashtra,Beauty,Lip Balm,4,134.0,0.25,UPI,Delivered,4
+ORD-106955,,Jatin Joshi,Chennai,Tamil Nadu,Home & Kitchen,Non-stick Tawa,1,699.0,0.25,UPI,Delivered,4
+ORD-106185,,Neha Bhat,Delhi,Delhi,Electronics,Smart Watch,1,2249.0,0.1,Cash on Delivery,Delivered,3
+ORD-105744,2025-11-09,Uma Rao,Vadodara,Gujarat,Electronics,USB-C Cable,2,299.0,0.25,Cash on Delivery,Delivered,4
+ORD-105031,2025-11-05,Vivek Sinha,Pune,Maharashtra,Home & Kitchen,Non-stick Tawa,3,664.0,0.1,UPI,Delivered,3
+ORD-107050,,Divya Chauhan,Mumbai,Maharashtra,Electronics,USB-C Cable,5,284.0,0.1,UPI,Delivered,4
+ORD-106789,,Imran Pillai,Mysuru,Karnataka,Sports,Skipping Rope,2,189.0,0.2,Net Banking,Delivered,
+ORD-104881,,Sneha Iyer,Mumbai,Maharashtra,Home & Kitchen,LED Desk Lamp,2,749.0,0.05,UPI,Delivered,5
+ORD-105094,,Rahul Das,Pune,Maharashtra,Home & Kitchen,Non-stick Tawa,3,699.0,0.2,UPI,Delivered,3
+ORD-106813,,Gauri Jain,Lucknow,Uttar Pradesh,Books,Notebook Pack of 6,4,237.0,0.0,Cash on Delivery,In Transit,
+ORD-105978,,Siddharth Nair,Bengaluru,Karnataka,Home & Kitchen,Pressure Cooker 3L,1,1599.0,0.0,Cash on Delivery,Delivered,2
+ORD-106059,,Abhishek Jain,Hyderabad,Telangana,Beauty,Sunscreen SPF 50,1,349.0,0.0,UPI,In Transit,
+ORD-104259,2025-11-03,Karan Menon,Delhi,Delhi,Fashion,Cotton T-shirt,3,399.0,0.0,Cash on Delivery,Returned,3
+ORD-105111,,Ishita Rao,Chandigarh,Chandigarh,Fashion,Cotton Saree,1,1499.0,0.15,UPI,Delivered,
+ORD-104497,,Keerthi Reddy,Bengaluru,Karnataka,Beauty,Hair Oil,5,249.0,,UPI,Delivered,4
+ORD-104395,,Pooja Das,Delhi,Delhi,Electronics,Smart Watch,5,2499.0,0.2,UPI,Delivered,4
+ORD-105007,,Bhavna Kapoor,Kolkata,West Bengal,Beauty,Hair Oil,1,249.0,0.05,UPI,Delivered,4
+ORD-104177,,Yash Thomas,Thiruvananthapuram,Kerala,Home & Kitchen,Pressure Cooker 3L,2,1599.0,0.25,UPI,Delivered,
+ORD-106127,,Sana Pillai,Thiruvananthapuram,Kerala,Fashion,Cotton Saree,2,1349.0,0.25,UPI,Delivered,
+ORD-106913,,Riya Menon,Coimbatore,Tamil Nadu,Fashion,Running Shoes,1,1899.0,0.05,UPI,Delivered,5
+ORD-106029,,Rahul Hegde,Chennai,Tamil Nadu,Fashion,Cotton Saree,1,1499.0,0.05,UPI,Returned,1
+ORD-105062,,Arnav Desai,Kochi,Kerala,Fashion,Cotton Saree,4,1499.0,0.1,Cash on Delivery,Delivered,
+ORD-106342,,Harini Sharma,Mumbai,Maharashtra,Electronics,Power Bank 10000mAh,1,899.0,0.15,Net Banking,Delivered,5
+ORD-104878,2025-07-11,Chitra Banerjee,Gurugram,Haryana,Books,Story Book Set,1,699.0,0.1,Cash on Delivery,In Transit,
+ORD-104125,,Varun Patel,Thiruvananthapuram,Kerala,Electronics,Bluetooth Speaker,4,1799.0,0.25,Card,Delivered,
+ORD-107313,,Zoya Kumar,Gurugram,Haryana,Electronics,Laptop Stand,2,899.0,0.2,Cash on Delivery,Delivered,5
+ORD-104989,,Bharat Kapoor,Bhubaneswar,Odisha,Home & Kitchen,Double Bedsheet,2,809.0,0.2,,Delivered,
+ORD-105844,2025-07-15,Aditya Khan,,Delhi,Electronics,Wireless Earbuds,1,1299.0,0.0,UPI,Delivered,
+ORD-105287,,Farah Reddy,Lucknow,Uttar Pradesh,Home & Kitchen,Pressure Cooker 3L,1,1599.0,0.1,UPI,Delivered,4
+ORD-104238,2025-08-07,Lakshmi Kumar,Hyderabad,Telangana,Books,Exam Guide,2,549.0,0.1,Card,Delivered,
+ORD-106079,,Pallavi Sinha,Mumbai,Maharashtra,Home & Kitchen,Pressure Cooker 3L,1,1519.0,0.1,UPI,Returned,
+ORD-104085,2025-02-25,Pranav Gill,Gurugram,Haryana,Fashion,Cotton Saree,3,1499.0,0.0,UPI,Delivered,4
+ORD-106123,,Aanya Thomas,Bengaluru,Karnataka,Sports,Cricket Bat,4,1299.0,0.05,UPI,Delivered,4
+ORD-106756,,Aarav Jain,Lucknow,Uttar Pradesh,Books,Story Book Set,1,664.0,0.0,UPI,Delivered,5
+ORD-106958,,Tarun Thomas,Mumbai,Maharashtra,Beauty,Lip Balm,1,134.0,0.0,UPI,Delivered,5
+ORD-106940,,Siddharth Sinha,Ahmedabad,Gujarat,Home & Kitchen,Double Bedsheet,2,899.0,0.25,,Delivered,
+ORD-106671,,Riya Khan,Jaipur,Rajasthan,Beauty,Face Wash,4,199.0,0.25,Card,Delivered,2
+ORD-104764,,Gaurav Jain,Indore,Madhya Pradesh,Home & Kitchen,LED Desk Lamp,2,749.0,0.0,Net Banking,Delivered,5
+ORD-104480,2025-02-03,Chitra Reddy,Delhi,Delhi,Fashion,Denim Jeans,3,1199.0,0.0,UPI,Delivered,5
+ORD-105376,,Chetan Banerjee,Kolkata,West Bengal,Books,Exam Guide,2,749.0,0.1,Cash on Delivery,Delivered,4
+ORD-105151,2025-09-09,Simran Agarwal,Bengaluru,Karnataka,Electronics,Wireless Earbuds,1,1299.0,0.0,Card,Delivered,
+ORD-104940,2025-04-06,Bharat Joshi,Gurugram,Haryana,Electronics,Smart Watch,1,2499.0,0.1,UPI,Delivered,
+ORD-104254,,Sahil Naidu,Kolkata,West Bengal,Home & Kitchen,LED Desk Lamp,1,712.0,0.0,Card,Cancelled,
+ORD-105722,,Gaurav Sinha,Mumbai,Maharashtra,Home & Kitchen,LED Desk Lamp,1,749.0,0.1,UPI,Returned,
+ORD-106288,,Chitra Bansal,Delhi,Delhi,Beauty,Lip Balm,1,149.0,0.25,UPI,Delivered,3
+ORD-104410,2025-10-14,Anjali Sinha,Mumbai,Maharashtra,Home & Kitchen,Pressure Cooker 3L,1,1599.0,0.0,UPI,Cancelled,
+ORD-104335,2025-08-04,Pranav Desai,Mumbai,Maharashtra,Fashion,Running Shoes,4,1899.0,0.1,Cash on Delivery,Delivered,
+ORD-104584,,Simran Nair,Jaipur,Rajasthan,Sports,Cricket Bat,1,1234.0,0.0,UPI,Returned,2
+ORD-106557,,Jatin Agarwal,Vadodara,Gujarat,Fashion,Running Shoes,1,1899.0,0.0,UPI,Delivered,
+ORD-104535,,Kavya Rao,Delhi,Delhi,Sports,Badminton Racket,1,854.0,0.15,UPI,Delivered,5
+ORD-105666,,Aditi Joshi,Mumbai,Maharashtra,Sports,Cricket Bat,2,1299.0,0.2,UPI,Delivered,5
+ORD-106171,,Tanvi Verma,Pune,Maharashtra,Sports,Yoga Mat,1,539.0,0.1,Cash on Delivery,Delivered,3
+ORD-106578,2025-09-04,Jatin Sharma,Bengaluru,Karnataka,Beauty,Sunscreen SPF 50,2,349.0,0.1,Card,Delivered,2
+ORD-105488,,Mehak Singh,Bengaluru,Karnataka,Fashion,Cotton T-shirt,2,359.0,0.15,Net Banking,Delivered,2
+ORD-106831,,Dhruv Singh,Mumbai,Maharashtra,Sports,Cricket Bat,5,749.0,0.1,UPI,Delivered,
+ORD-104389,,Aditya Banerjee,Delhi,Delhi,Beauty,Lip Balm,1,149.0,0.15,Cash on Delivery,Delivered,5
+ORD-106147,,Aarav Nair,Chennai,Tamil Nadu,Home & Kitchen,Non-stick Tawa,4,699.0,0.1,UPI,Delivered,3
+ORD-105012,,Dhruv Mishra,Mumbai,Maharashtra,Beauty,Lip Balm,2,149.0,0.2,UPI,Delivered,
+ORD-105825,,Tarun Kapoor,Bengaluru,Karnataka,Sports,Yoga Mat,2,599.0,0.15,,Delivered,4
+ORD-104372,,Arjun Naidu,Hyderabad,Telangana,Sports,Yoga Mat,1,599.0,0.1,UPI,In Transit,
+ORD-104585,,Kabir Fernandes,Gurugram,Haryana,Books,Paperback Novel,1,299.0,0.0,Cash on Delivery,Returned,4
+ORD-104680,,Yash Reddy,Hyderabad,Telangana,Home & Kitchen,Double Bedsheet,1,899.0,0.15,Cash on Delivery,Delivered,3
+ORD-106068,,Bharat Sinha,Bengaluru,Karnataka,Fashion,Denim Jeans,4,1199.0,0.0,Card,Delivered,4
+ORD-104806,,Nikhil Gill,Bengaluru,Karnataka,Beauty,Face Wash,5,179.0,0.05,UPI,Delivered,5
+ORD-104457,2025-02-12,Kunal Verma,Chennai,Tamil Nadu,Beauty,Hair Oil,1,249.0,0.05,Card,Delivered,5
+ORD-106729,,Kavya Chauhan,Indore,Madhya Pradesh,Electronics,USB-C Cable,1,299.0,0.25,UPI,Delivered,1
+ORD-105753,,Mohit Joshi,Jaipur,Rajasthan,Home & Kitchen,LED Desk Lamp,4,749.0,0.0,UPI,Delivered,
+ORD-106971,,Rahul Jain,Delhi,Delhi,Sports,Yoga Mat,4,599.0,0.0,UPI,Delivered,5
+ORD-104309,,Bhavna Nair,Kolkata,West Bengal,Electronics,Power Bank 10000mAh,1,949.0,0.25,UPI,Delivered,3
+ORD-105779,,Mehak Khan,Mumbai,Maharashtra,Sports,Cricket Bat,3,1299.0,0.0,UPI,Delivered,4
+ORD-107432,,Vaishnavi Patel,Hyderabad,Telangana,Beauty,Sunscreen SPF 50,2,349.0,0.05,UPI,Delivered,
+ORD-106360,,Divya Yadav,Mumbai,Maharashtra,Fashion,Denim Jeans,1,1139.0,0.0,UPI,In Transit,
+ORD-106158,,Shreya Chatterjee,Pune,Maharashtra,Beauty,Lip Balm,1,134.0,,Cash on Delivery,Delivered,4
+ORD-106652,2025-02-27,Simran Kumar,Hyderabad,Telangana,Home & Kitchen,Double Bedsheet,2,899.0,0.1,UPI,Returned,
+ORD-106329,2025-04-20,Chetan Naidu,Mysuru,Karnataka,Fashion,Cotton Saree,2,1499.0,0.1,UPI,Returned,1
+ORD-107407,,Aditi Patel,Vadodara,Gujarat,Home & Kitchen,Non-stick Tawa,1,699.0,0.05,UPI,Delivered,3
+ORD-106548,,Aditya Joshi,Kolkata,West Bengal,Beauty,Sunscreen SPF 50,4,349.0,0.15,UPI,Delivered,2
+ORD-106682,,Dhruv Chauhan,Kochi,Kerala,Home & Kitchen,LED Desk Lamp,1,749.0,0.0,UPI,Delivered,3
+ORD-104682,,Yash Gill,Bengaluru,Karnataka,Home & Kitchen,Double Bedsheet,2,899.0,0.25,UPI,Delivered,1
+ORD-107501,2025-11-25,Gaurav Singh,Chennai,Tamil Nadu,Books,Exam Guide,4,549.0,0.15,UPI,Delivered,4
+ORD-104903,2025-04-20,Sanjay Desai,Thiruvananthapuram,Kerala,Home & Kitchen,Non-stick Tawa,1,699.0,0.2,Cash on Delivery,Delivered,5
+ORD-106563,,Imran Hegde,Mysuru,Karnataka,Electronics,Wireless Earbuds,1,1299.0,0.1,UPI,Returned,3
+ORD-104827,,Keerthi Sinha,Hyderabad,Telangana,Books,Story Book Set,1,699.0,0.1,Cash on Delivery,Delivered,5
+ORD-104378,,Farhan Fernandes,Chennai,Tamil Nadu,Beauty,Face Wash,4,199.0,0.1,Card,Delivered,5
+ORD-105217,,Naina Patel,Hyderabad,Telangana,Electronics,Smart Watch,1,2374.0,0.1,UPI,Delivered,
+ORD-106326,,Aditi Kapoor,Vadodara,Gujarat,Home & Kitchen,Steel Water Bottle,4,449.0,0.1,UPI,Delivered,
+ORD-106171-DUP2,,Nikhil Bhat,Gurugram,Haryana,Electronics,Bluetooth Speaker,5,1799.0,0.1,UPI,In Transit,
+ORD-106133,,Jatin Nair,Indore,Madhya Pradesh,Electronics,USB-C Cable,5,284.0,0.0,UPI,Delivered,4
+ORD-106296,,Tarun Sinha,Pune,Maharashtra,Beauty,Lip Balm,4,149.0,0.0,UPI,Delivered,4
+ORD-106051,,Zoya Nair,Chennai,Tamil Nadu,Sports,Badminton Racket,4,899.0,0.0,Net Banking,Delivered,3
+ORD-106248,,Manish Kulkarni,Chandigarh,Chandigarh,Fashion,Cotton Saree,3,749.0,0.05,UPI,Delivered,5
+ORD-107512,,Lakshmi Rao,Bengaluru,Karnataka,Fashion,Running Shoes,2,1899.0,0.2,UPI,Delivered,3
+ORD-104108,,Rahul Gill,Mumbai,Maharashtra,Beauty,Lip Balm,5,142.0,0.1,UPI,Delivered,4
+ORD-104419,,Sneha Menon,Thiruvananthapuram,Kerala,Home & Kitchen,LED Desk Lamp,4,749.0,0.0,UPI,Cancelled,
+ORD-104909,2025-11-16,Riya Nair,Gurugram,Haryana,Fashion,Cotton Saree,3,1499.0,0.0,UPI,Delivered,4
+ORD-104801,2025-12-03,Harsh Bhat,Bengaluru,Karnataka,Fashion,Cotton T-shirt,2,399.0,0.1,UPI,Delivered,5
+ORD-106503,2025-09-11,Kabir Bhat,Delhi,Delhi,Home & Kitchen,Pressure Cooker 3L,2,1599.0,0.1,Cash on Delivery,Cancelled,
+ORD-105599,2025-07-11,Riya Verma,Hyderabad,Telangana,Beauty,Face Wash,3,199.0,0.15,UPI,Cancelled,
+ORD-105637,,Gauri Hegde,Lucknow,Uttar Pradesh,Electronics,Power Bank 10000mAh,1,999.0,0.1,Card,Delivered,
+ORD-104638,,Zoya Desai,Hyderabad,Telangana,Beauty,Sunscreen SPF 50,3,332.0,0.25,UPI,Delivered,3
+ORD-106689,,Kunal Gupta,Chennai,Tamil Nadu,Electronics,USB-C Cable,1,299.0,,UPI,Delivered,4
+ORD-105404,,Harsh Hegde,Bengaluru,Karnataka,Beauty,Sunscreen SPF 50,2,349.0,0.2,UPI,Returned,3
+ORD-104594,,Pallavi Banerjee,Bengaluru,Karnataka,Fashion,Denim Jeans,4,1199.0,0.15,UPI,Delivered,5
+ORD-107212,,Vaishnavi Naidu,Thiruvananthapuram,Kerala,Beauty,Face Wash,2,199.0,0.0,Net Banking,Delivered,
+ORD-106602,,Swati Khan,Mumbai,Maharashtra,Electronics,Power Bank 10000mAh,1,999.0,0.25,Cash on Delivery,Returned,1
+ORD-106016,2025-10-13,Nandini Kumar,Kolkata,West Bengal,Fashion,Running Shoes,3,1899.0,0.05,Card,Delivered,5
+ORD-106748,,Harsh Verma,Delhi,Delhi,Sports,Yoga Mat,2,539.0,0.1,Card,Delivered,
+ORD-105583,,Chitra Kulkarni,Thiruvananthapuram,Kerala,Beauty,Hair Oil,1,237.0,0.25,UPI,Delivered,
+ORD-106026,2025-11-18,Harini Iyer,Coimbatore,Tamil Nadu,Beauty,Face Wash,1,199.0,0.0,UPI,Delivered,4
+ORD-107293,2025-03-07,Harsh Chatterjee,Bengaluru,Karnataka,Electronics,USB-C Cable,1,269.0,0.1,UPI,Delivered,5
+ORD-106442,,Kunal Khan,Delhi,Delhi,Home & Kitchen,Pressure Cooker 3L,1,1599.0,0.0,UPI,Delivered,5
+ORD-104725,,Zoya Banerjee,Coimbatore,Tamil Nadu,Sports,Badminton Racket,2,809.0,,Cash on Delivery,Delivered,4
+ORD-105026,2025-01-31,Dhruv Gupta,Bengaluru,Karnataka,Sports,Cricket Bat,1,1299.0,0.05,UPI,Delivered,4
+ORD-105649,,Bharat Menon,Mumbai,Maharashtra,Home & Kitchen,Double Bedsheet,1,899.0,0.05,UPI,Delivered,5
+ORD-105160,,Aditi Yadav,Mumbai,Maharashtra,Home & Kitchen,Non-stick Tawa,1,699.0,0.0,UPI,Delivered,3
+ORD-107445,,Siddharth Singh,Hyderabad,Telangana,Home & Kitchen,Pressure Cooker 3L,1,1439.0,0.0,Card,Delivered,3
+ORD-106899,,Pranav Sinha,Coimbatore,Tamil Nadu,Electronics,Laptop Stand,1,854.0,0.1,Cash on Delivery,Delivered,
+ORD-104620,,Chitra Bansal,Gurugram,Haryana,Beauty,Lip Balm,1,149.0,0.15,UPI,Delivered,3
+ORD-104886,,Chetan Banerjee,Gurugram,Haryana,Fashion,Cotton T-shirt,1,379.0,0.0,UPI,Delivered,5
+ORD-106085,,Varun Mishra,Bengaluru,Karnataka,Sports,Skipping Rope,1,199.0,0.0,Cash on Delivery,Delivered,5
+ORD-107247,,Gaurav Khan,Gurugram,Haryana,Books,Exam Guide,1,494.0,0.0,UPI,Delivered,1
+ORD-104219,2025-07-11,Anjali Gupta,Delhi,Delhi,Fashion,Cotton T-shirt,3,359.0,0.1,UPI,Delivered,4
+ORD-105816,,Pranav Jain,Bengaluru,Karnataka,Home & Kitchen,Non-stick Tawa,3,699.0,0.15,UPI,Delivered,
+ORD-104313,2025-02-04,Simran Chauhan,Pune,Maharashtra,Sports,Badminton Racket,1,899.0,0.15,UPI,Delivered,1
+ORD-105936,,Imran Agarwal,Hyderabad,Telangana,Fashion,Cotton T-shirt,2,399.0,0.05,UPI,Delivered,
+ORD-107141,2025-09-30,Chetan Joshi,Mumbai,Maharashtra,Electronics,USB-C Cable,1,299.0,0.0,UPI,Delivered,5
+ORD-104050,,Tarun Patel,Bengaluru,Karnataka,Electronics,Power Bank 10000mAh,1,949.0,0.05,Card,Delivered,5
+ORD-105318,2025-08-14,Tarun Desai,Ahmedabad,Gujarat,Home & Kitchen,LED Desk Lamp,2,749.0,0.0,Cash on Delivery,Delivered,
+ORD-107058,,Neha Bansal,Indore,Madhya Pradesh,Electronics,USB-C Cable,1,299.0,0.15,Card,Delivered,4
+ORD-104274,,Uma Kumar,Gurugram,Haryana,Electronics,Laptop Stand,3,899.0,0.1,Card,Delivered,5
+ORD-107065,,Tanvi Naidu,Kochi,Kerala,Home & Kitchen,Pressure Cooker 3L,4,1439.0,0.15,UPI,Delivered,4
+ORD-104264,2025-09-23,Abhishek Desai,Bengaluru,Karnataka,Fashion,Cotton Saree,4,1424.0,0.15,UPI,Delivered,
+ORD-107243,,Aditi Khan,Kolkata,West Bengal,Home & Kitchen,LED Desk Lamp,4,749.0,0.1,Card,Delivered,
+ORD-106725,,Meera Jain,Hyderabad,Telangana,Home & Kitchen,Double Bedsheet,1,899.0,0.15,Cash on Delivery,Delivered,3
+ORD-104306,,Aditi Iyer,Delhi,Delhi,Books,Notebook Pack of 6,3,249.0,0.25,Cash on Delivery,Delivered,
+ORD-104716,,Riya Jain,Chandigarh,Chandigarh,Sports,Yoga Mat,5,599.0,0.0,UPI,Delivered,
+ORD-106826,,Pooja Kapoor,Chennai,Tamil Nadu,Sports,Yoga Mat,1,599.0,0.1,Card,Delivered,5
+ORD-106814,,Vivek Chauhan,Pune,Maharashtra,Fashion,Cotton Saree,2,1499.0,0.15,UPI,In Transit,
+ORD-104017,,Uma Singh,Kolkata,West Bengal,Home & Kitchen,Non-stick Tawa,1,699.0,0.0,Card,Delivered,4
+ORD-107367,,Naina Kulkarni,Delhi,Delhi,Beauty,Face Wash,2,199.0,0.05,Card,In Transit,
+ORD-106895,,Tanvi Thomas,Bhubaneswar,Odisha,Books,Paperback Novel,1,299.0,0.0,UPI,Delivered,5
+ORD-104054,,Kavya Chauhan,Bengaluru,Karnataka,Electronics,Wireless Earbuds,2,1299.0,0.0,UPI,Delivered,4
+ORD-104364,2025-10-28,Nikhil Iyer,Coimbatore,Tamil Nadu,Books,Notebook Pack of 6,2,249.0,0.2,UPI,Cancelled,
+ORD-105985,2025-06-07,Tanvi Bhat,Bengaluru,Karnataka,Home & Kitchen,Pressure Cooker 3L,3,1599.0,0.0,Net Banking,Delivered,5
+ORD-107127,2025-03-11,Sana Verma,Pune,Maharashtra,Fashion,Cotton T-shirt,1,399.0,,UPI,Delivered,3
+ORD-104824,,Dhruv Sharma,Kolkata,West Bengal,Fashion,Denim Jeans,4,1199.0,0.15,Net Banking,Delivered,5
+ORD-105301,,Keerthi Das,,Uttar Pradesh,Home & Kitchen,Pressure Cooker 3L,1,1599.0,,UPI,Delivered,5
+ORD-106435,,Nandini Kumar,Gurugram,Haryana,Beauty,Sunscreen SPF 50,5,349.0,0.1,Cash on Delivery,Delivered,4
+ORD-107475,,Chitra Singh,Pune,Maharashtra,Beauty,Face Wash,1,199.0,0.15,UPI,Delivered,4
+ORD-107515,,Naveen Iyer,Chennai,Tamil Nadu,Beauty,Hair Oil,1,249.0,0.0,UPI,Delivered,4
+ORD-104545,,Aanya Verma,Delhi,Delhi,Home & Kitchen,Pressure Cooker 3L,5,1599.0,0.2,Card,Delivered,
+ORD-104553,2025-04-11,Sneha Reddy,Chandigarh,Chandigarh,Fashion,Denim Jeans,5,1199.0,0.0,UPI,Delivered,5
+ORD-105219,2025-03-26,Sahil Kapoor,Mumbai,Maharashtra,Home & Kitchen,Pressure Cooker 3L,2,1599.0,0.1,Card,Delivered,
+ORD-106596,2025-03-02,Jaya Khan,Gurugram,Haryana,Fashion,Cotton Kurta,4,799.0,0.25,UPI,Delivered,5
+ORD-105561,2025-10-27,Aarav Nair,Chennai,Tamil Nadu,Home & Kitchen,Double Bedsheet,3,899.0,0.0,UPI,Delivered,2
+ORD-107010,2025-08-25,Pranav Verma,Hyderabad,Telangana,Home & Kitchen,Steel Water Bottle,4,449.0,0.1,Net Banking,Cancelled,
+ORD-105141,,Deepak Kapoor,Hyderabad,Telangana,Home & Kitchen,Double Bedsheet,2,899.0,0.25,Card,Delivered,
+ORD-105283,,Deepak Patel,Mumbai,Maharashtra,Fashion,Cotton Kurta,2,799.0,0.0,UPI,Delivered,5
+ORD-104234,,Deepak Kumar,Thiruvananthapuram,Kerala,Electronics,USB-C Cable,1,299.0,0.1,UPI,Delivered,4
+ORD-107029,,Varun Iyer,Bengaluru,Karnataka,Fashion,Cotton Saree,2,1499.0,0.15,Cash on Delivery,Delivered,4
+ORD-105821,,Tarun Bansal,Chennai,Tamil Nadu,Electronics,Wireless Earbuds,2,1169.0,,Card,Cancelled,
+ORD-107384,,Nikhil Banerjee,Coimbatore,Tamil Nadu,Electronics,Laptop Stand,3,899.0,0.0,Card,Delivered,
+ORD-107263,2025-05-30,Neha Hegde,Coimbatore,Tamil Nadu,Sports,Cricket Bat,1,1299.0,0.0,UPI,Delivered,5
+ORD-106874,,Sahil Bansal,Mysuru,Karnataka,Sports,Badminton Racket,3,899.0,0.25,UPI,Delivered,
+ORD-105679,2025-03-28,Nandini Joshi,Thiruvananthapuram,Kerala,Home & Kitchen,LED Desk Lamp,4,712.0,0.0,UPI,Delivered,5
+ORD-106538,,Nandini Saxena,Hyderabad,Telangana,Books,Notebook Pack of 6,2,249.0,0.05,Card,Delivered,
+ORD-106072,2025-11-21,Kabir Saxena,Delhi,Delhi,Electronics,Bluetooth Speaker,1,1799.0,0.0,UPI,Delivered,4
+ORD-107612,,Meera Iyer,Thiruvananthapuram,Kerala,Electronics,Smart Watch,5,2249.0,0.1,UPI,Delivered,1
+ORD-107469,,Sneha Naidu,Bengaluru,Karnataka,Fashion,Cotton Saree,3,1424.0,0.05,Card,Delivered,4
+ORD-105310,,Siddharth Banerjee,Gurugram,Haryana,Fashion,Running Shoes,2,1899.0,,Net Banking,Cancelled,
+ORD-105470,,Keerthi Singh,Chandigarh,Chandigarh,Sports,Cricket Bat,2,1299.0,0.0,UPI,Delivered,4
+ORD-107413,2025-09-20,Sana Kulkarni,Hyderabad,Telangana,Home & Kitchen,Pressure Cooker 3L,1,1519.0,0.1,UPI,Delivered,2
+ORD-104208,,Arjun Singh,Lucknow,Uttar Pradesh,Home & Kitchen,Non-stick Tawa,1,699.0,0.25,UPI,Delivered,
+ORD-106425,,Abhishek Mishra,Bengaluru,Karnataka,Beauty,Lip Balm,5,149.0,0.0,Card,Delivered,5
+ORD-104433,,Anjali Sharma,Gurugram,Haryana,Electronics,Power Bank 10000mAh,1,899.0,0.15,UPI,Delivered,4
+ORD-106753,,Amit Hegde,Kochi,Kerala,Home & Kitchen,Double Bedsheet,5,899.0,0.1,UPI,Delivered,5
+ORD-105918,2025-06-01,Riya Nair,Kochi,Kerala,Fashion,Running Shoes,1,1899.0,0.0,UPI,In Transit,
+ORD-104530,,Imran Saxena,Lucknow,Uttar Pradesh,Fashion,Denim Jeans,1,1199.0,0.0,UPI,Delivered,5
+ORD-106983,,Neha Thomas,Hyderabad,Telangana,Sports,Skipping Rope,5,199.0,0.25,Card,Delivered,5
+ORD-105322,,Lakshmi Khan,Thiruvananthapuram,Kerala,Fashion,Cotton Saree,5,1424.0,0.2,UPI,Delivered,4
+ORD-105565,2025-10-17,Chetan Thomas,Chennai,Tamil Nadu,Home & Kitchen,Double Bedsheet,3,899.0,0.0,Net Banking,In Transit,
+ORD-107013,,Pranav Banerjee,Coimbatore,Tamil Nadu,Fashion,Cotton Kurta,1,799.0,0.25,Card,Delivered,5
+ORD-104431,,Pranav Pillai,Delhi,Delhi,Sports,Badminton Racket,1,809.0,0.0,Card,Delivered,5
+ORD-106260,,Priya Rao,Chennai,Tamil Nadu,Sports,Cricket Bat,2,1299.0,0.1,UPI,Delivered,1
+ORD-105557,,Aditya Verma,Vadodara,Gujarat,Electronics,Bluetooth Speaker,5,1799.0,0.25,UPI,Returned,3
+ORD-106468,2025-06-11,Sahil Agarwal,,Kerala,Beauty,Lip Balm,2,149.0,0.15,UPI,Returned,1
+ORD-105286,2025-11-08,Harini Naidu,Kochi,Kerala,Home & Kitchen,Double Bedsheet,1,899.0,0.1,Card,Delivered,5
+ORD-105836,,Swati Agarwal,Bengaluru,Karnataka,Electronics,Smart Watch,1,2499.0,0.0,UPI,In Transit,
+ORD-107098,,Chitra Singh,Lucknow,Uttar Pradesh,Electronics,Smart Watch,1,2499.0,0.25,Cash on Delivery,In Transit,
+ORD-104468,,Simran Kapoor,Bengaluru,Karnataka,Sports,Cricket Bat,2,1299.0,0.0,Card,Delivered,4
+ORD-105619,2025-03-16,Deepak Desai,Lucknow,Uttar Pradesh,Fashion,Cotton Kurta,1,799.0,0.1,Net Banking,Cancelled,
+ORD-105385,,Deepa Pillai,Mumbai,Maharashtra,Electronics,Smart Watch,2,2499.0,0.0,UPI,Delivered,
+ORD-105729,,Ananya Hegde,Hyderabad,Telangana,Beauty,Face Wash,4,199.0,0.1,Cash on Delivery,Delivered,4
+ORD-104767,,Yash Bansal,Pune,Maharashtra,Home & Kitchen,Steel Water Bottle,2,449.0,0.1,UPI,Delivered,
+ORD-106939,2025-07-26,Aditya Iyer,Gurugram,Haryana,Beauty,Sunscreen SPF 50,1,349.0,0.1,Card,Delivered,5
+ORD-107020,2025-12-23,Kunal Mishra,Hyderabad,Telangana,Books,Notebook Pack of 6,1,249.0,0.0,UPI,Delivered,5
+ORD-105680,2025-11-28,Dhruv Menon,Mumbai,Maharashtra,Electronics,Smart Watch,1,2499.0,0.05,UPI,In Transit,
+ORD-104624,,Sahil Chatterjee,Kochi,Kerala,Books,Story Book Set,1,699.0,0.1,UPI,Delivered,
+ORD-106731,,Siddharth Rao,Vadodara,Gujarat,Home & Kitchen,Steel Water Bottle,2,449.0,0.0,UPI,Delivered,3
+ORD-104004,,Uma Verma,Delhi,Delhi,Fashion,Cotton Kurta,1,719.0,0.0,Net Banking,Delivered,5
+ORD-104795,,Aditya Bhat,Mumbai,Maharashtra,Books,Paperback Novel,4,299.0,0.0,Cash on Delivery,Delivered,
+ORD-106744,2025-03-17,Ritesh Reddy,Bengaluru,Karnataka,Books,Exam Guide,5,549.0,0.0,Cash on Delivery,Delivered,
+ORD-104690,,Rohan Desai,Jaipur,Rajasthan,Books,Story Book Set,4,699.0,0.1,,Cancelled,
+ORD-105427,,Rahul Agarwal,Mumbai,Maharashtra,Books,Exam Guide,5,549.0,0.1,Cash on Delivery,In Transit,
+ORD-106593,,Gaurav Rao,Pune,Maharashtra,Books,Exam Guide,1,549.0,0.0,Net Banking,Delivered,3
+ORD-107199,,Gaurav Kumar,Bengaluru,Karnataka,Home & Kitchen,Steel Water Bottle,1,449.0,0.0,UPI,Delivered,2
+ORD-106619,,Varun Chatterjee,Chennai,Tamil Nadu,Books,Notebook Pack of 6,5,249.0,0.0,UPI,Delivered,4
+ORD-107324,,Riya Shah,Chennai,Tamil Nadu,Fashion,Cotton T-shirt,2,379.0,0.05,UPI,Delivered,4
+ORD-105196,,Kabir Gill,Lucknow,Uttar Pradesh,Beauty,Sunscreen SPF 50,1,349.0,0.2,Net Banking,Delivered,2
+ORD-107394,,Nikhil Naidu,Kolkata,West Bengal,Home & Kitchen,Non-stick Tawa,2,629.0,0.15,Net Banking,Delivered,4
+ORD-104136,2025-01-21,Riya Kulkarni,Coimbatore,Tamil Nadu,Fashion,Running Shoes,1,1899.0,0.1,UPI,Delivered,4
+ORD-104483,,Meera Yadav,Hyderabad,Telangana,Electronics,Smart Watch,3,2499.0,0.15,Card,Delivered,5
+ORD-106973,2025-06-19,Ishita Kumar,Mumbai,Maharashtra,Beauty,Sunscreen SPF 50,1,349.0,0.2,UPI,Delivered,4
+ORD-106181,,Imran Sinha,Mumbai,Maharashtra,Books,Story Book Set,1,699.0,0.25,UPI,Delivered,3
+ORD-105888,,Harsh Pillai,Bengaluru,Karnataka,Fashion,Cotton Saree,1,1349.0,0.25,Cash on Delivery,Delivered,
+ORD-104864,,Simran Thomas,Mumbai,Maharashtra,Fashion,Denim Jeans,1,1199.0,0.1,Cash on Delivery,Delivered,5
+ORD-107179,2025-11-17,Dhruv Verma,Kochi,Kerala,Electronics,Wireless Earbuds,1,1299.0,0.25,UPI,Delivered,5
+ORD-107637,2025-02-11,Anjali Gupta,Jaipur,Rajasthan,Electronics,Wireless Earbuds,1,1299.0,0.1,Card,Cancelled,
+ORD-106551,,Deepak Yadav,Mumbai,Maharashtra,Sports,Skipping Rope,5,199.0,0.05,UPI,Delivered,4
+ORD-106735,,Harsh Gill,Kolkata,West Bengal,Fashion,Denim Jeans,1,1199.0,0.25,UPI,Delivered,5
+ORD-107374,,Divya Bansal,Chandigarh,Chandigarh,Fashion,Running Shoes,5,749.0,0.1,Cash on Delivery,Delivered,
+ORD-106798,2025-05-25,Gauri Kulkarni,Chennai,Tamil Nadu,Sports,Badminton Racket,3,899.0,0.0,UPI,In Transit,
+ORD-107302,,Farhan Verma,Ahmedabad,Gujarat,Fashion,Denim Jeans,1,1199.0,0.1,UPI,Delivered,1
+ORD-104742,,Anjali Bhat,Chennai,Tamil Nadu,Home & Kitchen,Double Bedsheet,1,899.0,0.1,Card,Delivered,
+ORD-105428,,Ritesh Gill,Mumbai,Maharashtra,Electronics,Laptop Stand,1,899.0,0.1,UPI,Delivered,2
+ORD-104257,,Vaishnavi Yadav,Delhi,Delhi,Fashion,Running Shoes,1,1899.0,0.0,Card,Delivered,5
+ORD-105408,,Keerthi Yadav,Pune,Maharashtra,Home & Kitchen,LED Desk Lamp,5,749.0,,UPI,Delivered,
+ORD-104677,,Divya Jain,Delhi,Delhi,Beauty,Face Wash,5,199.0,0.1,UPI,Delivered,5
+ORD-106322,,Imran Kulkarni,Mumbai,Maharashtra,Electronics,Smart Watch,3,2499.0,0.15,Cash on Delivery,Delivered,
+ORD-104994,,Radhika Chatterjee,Gurugram,Haryana,Beauty,Sunscreen SPF 50,1,349.0,0.25,Card,Delivered,5
+ORD-104700,,Aarav Agarwal,Kolkata,West Bengal,Beauty,Hair Oil,1,249.0,,Card,Delivered,5
+ORD-105766,2025-05-31,Aanya Agarwal,Hyderabad,Telangana,Fashion,Cotton Kurta,1,799.0,0.1,Card,Delivered,4
+ORD-105264,,Harini Agarwal,Pune,Maharashtra,Electronics,USB-C Cable,1,299.0,0.05,Card,Delivered,4
+ORD-104546,,Uma Banerjee,Kolkata,West Bengal,Books,Exam Guide,2,549.0,0.2,UPI,In Transit,
+ORD-106965,,Pranav Rao,Gurugram,Haryana,Electronics,Wireless Earbuds,1,1299.0,0.15,Cash on Delivery,Cancelled,
+ORD-107000,2025-03-29,Aarav Reddy,Pune,Maharashtra,Fashion,Cotton T-shirt,1,359.0,0.1,Net Banking,Delivered,2
+ORD-104147,2025-06-24,Aanya Kumar,Kolkata,West Bengal,Home & Kitchen,LED Desk Lamp,2,749.0,0.05,Card,Delivered,
+ORD-107490,,Gaurav Agarwal,Hyderabad,Telangana,Electronics,USB-C Cable,4,284.0,0.0,UPI,Delivered,1
+ORD-107088,,Kabir Verma,Coimbatore,Tamil Nadu,Home & Kitchen,LED Desk Lamp,3,749.0,0.2,UPI,Delivered,
+ORD-105588,,Deepa Joshi,Delhi,Delhi,Beauty,Hair Oil,4,249.0,0.0,UPI,Delivered,4
+ORD-105459,,Naina Chauhan,Chennai,Tamil Nadu,Home & Kitchen,Steel Water Bottle,1,404.0,0.25,UPI,Delivered,
+ORD-105493,2025-03-05,Naina Thomas,Lucknow,Uttar Pradesh,Electronics,Smart Watch,1,2499.0,0.25,UPI,Delivered,5
+ORD-104319,,Mehak Kumar,Lucknow,Uttar Pradesh,Fashion,Cotton Kurta,1,799.0,0.25,UPI,Delivered,3
+ORD-105330,,Suresh Reddy,Lucknow,Uttar Pradesh,Home & Kitchen,Non-stick Tawa,2,699.0,0.0,UPI,Delivered,
+ORD-105940,,Pranav Pillai,Bengaluru,Karnataka,Books,Story Book Set,1,629.0,0.0,UPI,Delivered,2
+ORD-107108,,Sanjay Verma,Mysuru,Karnataka,Fashion,Cotton Saree,1,1499.0,0.05,UPI,Delivered,4
+ORD-106180,,Priya Kulkarni,Delhi,Delhi,Electronics,Wireless Earbuds,4,1299.0,0.05,Cash on Delivery,Delivered,3
+ORD-104570,,Tanvi Nair,Kochi,Kerala,Electronics,Smart Watch,1,2499.0,0.05,,Delivered,5
+ORD-104847,,Lakshmi Joshi,Mysuru,Karnataka,Home & Kitchen,LED Desk Lamp,1,674.0,0.0,UPI,Delivered,3
+ORD-104089,,Chitra Banerjee,Pune,Maharashtra,Electronics,USB-C Cable,4,299.0,0.25,UPI,Cancelled,
+ORD-104509,,Mohit Fernandes,Indore,Madhya Pradesh,Books,Story Book Set,1,664.0,0.1,UPI,Delivered,4
+ORD-107004,,Sneha Chatterjee,Hyderabad,Telangana,Sports,Skipping Rope,2,199.0,0.15,UPI,Delivered,4
+ORD-104300,,Rahul Bansal,Kolkata,West Bengal,Books,Notebook Pack of 6,4,249.0,0.1,UPI,In Transit,
+ORD-104593,,Nikhil Gill,Mumbai,Maharashtra,Home & Kitchen,LED Desk Lamp,2,749.0,0.0,Card,Delivered,4
+ORD-105486,,Vikram Das,Hyderabad,Telangana,Beauty,Lip Balm,5,149.0,0.05,Cash on Delivery,Delivered,3
+ORD-105942,,Arnav Menon,Bengaluru,Karnataka,Books,Notebook Pack of 6,1,249.0,0.0,UPI,Delivered,
+ORD-106962,,Sneha Verma,Chennai,Tamil Nadu,Fashion,Cotton Kurta,1,719.0,0.0,UPI,Delivered,4
+ORD-104132,2025-11-12,Vaishnavi Hegde,Delhi,Delhi,Home & Kitchen,Pressure Cooker 3L,1,1599.0,0.05,UPI,Delivered,
+ORD-106131,2025-01-23,Tarun Shah,Chennai,Tamil Nadu,Home & Kitchen,Non-stick Tawa,1,749.0,0.25,Card,Delivered,1
+ORD-105120,2025-12-11,Jaya Iyer,Mumbai,Maharashtra,Books,Paperback Novel,3,299.0,0.25,Card,Delivered,3
+ORD-106034,,Chitra Kapoor,Lucknow,Uttar Pradesh,Home & Kitchen,LED Desk Lamp,2,749.0,0.2,UPI,In Transit,
+ORD-105700,,Deepak Gupta,Kochi,Kerala,Home & Kitchen,Non-stick Tawa,1,699.0,0.05,UPI,Delivered,4
+ORD-106543,,Tarun Gill,Mumbai,Maharashtra,Fashion,Running Shoes,4,1709.0,0.1,Cash on Delivery,Delivered,
+ORD-105382,,Mehak Joshi,Hyderabad,Telangana,Beauty,Face Wash,1,199.0,0.05,UPI,Delivered,4
+ORD-107466,,Dhruv Khan,Pune,Maharashtra,Fashion,Denim Jeans,2,1199.0,0.0,UPI,Delivered,3
+ORD-104119,,Ananya Naidu,Mumbai,Maharashtra,Home & Kitchen,Steel Water Bottle,2,449.0,0.0,UPI,Returned,2
+ORD-105304,,Naveen Das,Kolkata,West Bengal,Beauty,Sunscreen SPF 50,2,332.0,0.25,UPI,Returned,3
+ORD-106919,2025-06-11,Harsh Yadav,Chennai,Tamil Nadu,Sports,Cricket Bat,4,1299.0,0.2,UPI,Delivered,4
+ORD-107021,,Priya Chauhan,Mumbai,Maharashtra,Sports,Skipping Rope,3,199.0,,Card,Delivered,1
+ORD-105368,2025-04-18,Farah Naidu,Hyderabad,Telangana,Electronics,Smart Watch,4,2499.0,0.1,Card,Delivered,
+ORD-104780,,Aditya Sharma,Chennai,Tamil Nadu,Home & Kitchen,Double Bedsheet,4,899.0,0.05,UPI,Delivered,5
+ORD-104106,2025-01-05,Tanvi Kumar,Coimbatore,Tamil Nadu,Fashion,Denim Jeans,4,1199.0,0.1,,Delivered,4
+ORD-104828,,Amit Bansal,Mumbai,Maharashtra,Books,Paperback Novel,1,299.0,0.1,UPI,Delivered,3
+ORD-105908,,Gaurav Jain,Pune,Maharashtra,Books,Story Book Set,1,699.0,0.25,Card,Delivered,5
+ORD-105962,,Ishita Chatterjee,Bengaluru,Karnataka,Home & Kitchen,LED Desk Lamp,1,749.0,0.15,UPI,Cancelled,
+ORD-105866,2025-01-17,Harsh Verma,Bengaluru,Karnataka,Home & Kitchen,Non-stick Tawa,4,629.0,0.0,UPI,Delivered,5
+ORD-106534,,Deepak Patel,Mumbai,Maharashtra,Books,Paperback Novel,1,299.0,0.0,Card,Delivered,
+ORD-105179,,Keerthi Reddy,Chennai,Tamil Nadu,Home & Kitchen,Double Bedsheet,2,899.0,0.0,UPI,Cancelled,
+ORD-104323,,Jatin Yadav,Chennai,Tamil Nadu,Fashion,Cotton Saree,3,1349.0,0.2,Cash on Delivery,Delivered,3
+ORD-105049,,Sahil Jain,Delhi,Delhi,Electronics,Smart Watch,1,2374.0,0.05,UPI,Delivered,5
+ORD-105573,,Pallavi Rao,Mumbai,Maharashtra,Books,Exam Guide,2,549.0,0.0,Card,Delivered,5
+ORD-106353,2025-11-04,Arjun Menon,Bengaluru,Karnataka,Sports,Yoga Mat,1,539.0,0.0,UPI,Delivered,4
+ORD-104141,,Manish Jain,Mumbai,Maharashtra,Electronics,Power Bank 10000mAh,1,999.0,0.2,Cash on Delivery,Delivered,5
+ORD-104609,2025-02-18,Tanvi Jain,Lucknow,Uttar Pradesh,Electronics,Wireless Earbuds,1,1234.0,0.1,Cash on Delivery,Delivered,4
+ORD-104064,2025-10-31,Anjali Verma,Coimbatore,Tamil Nadu,Fashion,Cotton Saree,3,1499.0,0.0,Cash on Delivery,Delivered,4
+ORD-105207,,Meera Nair,Vadodara,Gujarat,Electronics,Smart Watch,1,2499.0,0.05,Net Banking,Delivered,5
+ORD-107323,2025-06-13,Meera Nair,Pune,Maharashtra,Home & Kitchen,Steel Water Bottle,1,449.0,0.25,Cash on Delivery,In Transit,
+ORD-107463,,Swati Naidu,Indore,Madhya Pradesh,Fashion,Cotton Kurta,1,719.0,0.0,Net Banking,Delivered,3
+ORD-106967,,Zoya Menon,Mumbai,Maharashtra,Electronics,Wireless Earbuds,4,1299.0,0.05,UPI,Delivered,
+ORD-106224,,Vaishnavi Hegde,Bhubaneswar,Odisha,Home & Kitchen,Steel Water Bottle,4,449.0,0.1,UPI,Returned,3
+ORD-107442,2025-02-24,Jatin Agarwal,Vadodara,Gujarat,Electronics,Power Bank 10000mAh,1,999.0,0.0,Cash on Delivery,Delivered,4
+ORD-106361,2025-12-14,Farah Bansal,Gurugram,Haryana,Home & Kitchen,Double Bedsheet,3,899.0,0.05,Card,Delivered,5
+ORD-106771,,Karan Kulkarni,Pune,Maharashtra,Sports,Skipping Rope,3,199.0,0.15,,Delivered,
+ORD-107131,,Rohan Reddy,Bengaluru,Karnataka,Electronics,Laptop Stand,4,899.0,0.0,UPI,Returned,2
+ORD-107602,,Vaishnavi Reddy,Bengaluru,Karnataka,Fashion,Cotton Kurta,1,799.0,0.15,Net Banking,Delivered,5
+ORD-105737,,Lakshmi Gupta,Delhi,Delhi,Electronics,Wireless Earbuds,1,1299.0,0.2,UPI,Cancelled,
+ORD-105444,,Gauri Verma,Mumbai,Maharashtra,Electronics,Smart Watch,2,2249.0,0.0,Cash on Delivery,Delivered,5
+ORD-105069,,Nikhil Chatterjee,Gurugram,Haryana,Fashion,Cotton Saree,5,1499.0,0.25,UPI,Delivered,
+ORD-106277,2025-04-25,Arnav Banerjee,Chandigarh,Chandigarh,Electronics,Bluetooth Speaker,4,1799.0,0.0,Card,Delivered,4
+ORD-104277,2025-08-22,Neha Bhat,Mumbai,Maharashtra,Fashion,Running Shoes,2,1899.0,0.0,Cash on Delivery,Delivered,
+ORD-107525,2025-04-09,Farhan Sharma,Mumbai,Maharashtra,Beauty,Sunscreen SPF 50,1,349.0,0.1,Card,Delivered,5
+ORD-106409,,Uma Agarwal,Mumbai,Maharashtra,Electronics,Laptop Stand,1,749.0,0.0,Card,Delivered,4
+ORD-106236,,Pooja Thomas,Chennai,Tamil Nadu,Sports,Badminton Racket,1,899.0,0.2,Card,Delivered,5
+ORD-104837,,Naveen Rao,Mumbai,Maharashtra,Sports,Badminton Racket,5,899.0,0.0,UPI,Delivered,1
+ORD-106294,,Chitra Patel,Delhi,Delhi,Beauty,Hair Oil,1,249.0,0.2,Card,Delivered,5
+ORD-105813,,Abhishek Hegde,Kochi,Kerala,Sports,Yoga Mat,2,599.0,0.25,UPI,Delivered,
+ORD-105201,,Yash Gupta,Mumbai,Maharashtra,Sports,Yoga Mat,2,599.0,0.05,UPI,Delivered,1
+ORD-104771,,Jaya Kulkarni,Chennai,Tamil Nadu,Beauty,Lip Balm,1,149.0,0.2,UPI,Delivered,1
+ORD-106834,,Ananya Kulkarni,Gurugram,Haryana,Fashion,Running Shoes,1,1899.0,0.0,UPI,Delivered,
+ORD-107290,,Sahil Khan,Lucknow,Uttar Pradesh,Fashion,Cotton Kurta,3,759.0,0.15,Net Banking,Delivered,3
+ORD-107484,,Ananya Chatterjee,Pune,Maharashtra,Fashion,Cotton Saree,5,1499.0,0.25,Card,Delivered,
+ORD-105483,,Siddharth Fernandes,Nagpur,Maharashtra,Sports,Badminton Racket,2,899.0,0.0,UPI,In Transit,
+ORD-106317,,Varun Sinha,Chennai,Tamil Nadu,Fashion,Cotton Saree,3,1499.0,0.15,UPI,Delivered,4
+ORD-105650,,Siddharth Singh,Gurugram,Haryana,Electronics,Wireless Earbuds,1,1299.0,0.05,UPI,Delivered,4
+ORD-104604,,Karan Nair,Mysuru,Karnataka,Sports,Cricket Bat,2,1299.0,0.0,Card,Delivered,5
+ORD-104936,,Radhika Iyer,Pune,Maharashtra,Electronics,Laptop Stand,5,899.0,,Card,In Transit,
+ORD-104870,,Arjun Khan,Gurugram,Haryana,Home & Kitchen,Steel Water Bottle,1,404.0,0.25,UPI,Delivered,3
+ORD-107639,,Karan Reddy,Chennai,Tamil Nadu,Fashion,Denim Jeans,3,1199.0,0.0,Net Banking,Returned,2
+ORD-106289,,Sana Jain,Chennai,Tamil Nadu,Fashion,Cotton T-shirt,1,359.0,0.05,Net Banking,Delivered,4
+ORD-107409,,Swati Patel,Hyderabad,Telangana,Home & Kitchen,Non-stick Tawa,2,699.0,0.15,Card,Delivered,2
+ORD-106847,2025-08-17,Vaishnavi Iyer,Mumbai,Maharashtra,Sports,Cricket Bat,3,1299.0,,Card,Delivered,4
+ORD-104551,,Rohan Menon,Jaipur,Rajasthan,Fashion,Cotton Saree,1,1499.0,0.15,Cash on Delivery,Delivered,4
+ORD-107530,,Pallavi Sinha,Hyderabad,Telangana,Beauty,Sunscreen SPF 50,1,349.0,0.15,UPI,Delivered,5
+ORD-107206,,Pranav Menon,Hyderabad,Telangana,Electronics,Power Bank 10000mAh,2,999.0,0.0,Net Banking,Cancelled,
+ORD-107092,,Deepak Das,Gurugram,Haryana,Beauty,Sunscreen SPF 50,5,314.0,0.15,Card,Delivered,3
+ORD-104750,,Mehak Hegde,Bengaluru,Karnataka,Books,Paperback Novel,1,299.0,0.25,Cash on Delivery,Delivered,
+ORD-106469,,Aanya Banerjee,Hyderabad,Telangana,Books,Story Book Set,2,699.0,0.0,Net Banking,Returned,
+ORD-107298,,Bharat Khan,Bengaluru,Karnataka,Home & Kitchen,Double Bedsheet,2,854.0,0.0,Card,Delivered,4
+ORD-106820,2025-11-22,Swati Bhat,Chandigarh,Chandigarh,Sports,Badminton Racket,2,749.0,0.1,Cash on Delivery,Cancelled,
+ORD-105175,2025-06-05,Sanjay Das,Jaipur,Rajasthan,Electronics,USB-C Cable,5,284.0,0.1,UPI,Delivered,5
+ORD-107277,,Naveen Agarwal,Kolkata,West Bengal,Books,Paperback Novel,1,299.0,0.2,UPI,Delivered,
+ORD-107575,,Ishita Mishra,Kolkata,West Bengal,Fashion,Denim Jeans,4,1199.0,0.25,Net Banking,Delivered,5
+ORD-106713,,Vivek Kumar,Gurugram,Haryana,Fashion,Denim Jeans,1,1199.0,0.2,,Delivered,
+ORD-106191,2025-10-30,Karan Rao,Bhubaneswar,Odisha,Fashion,Cotton Kurta,1,759.0,0.0,UPI,Returned,3
+ORD-105664,2025-12-27,Deepak Sharma,Hyderabad,Telangana,Fashion,Cotton Kurta,1,799.0,0.05,UPI,Delivered,5
+ORD-105100,,Swati Pillai,Lucknow,Uttar Pradesh,Books,Story Book Set,5,699.0,0.0,UPI,Delivered,5
+ORD-105037,2025-04-20,Radhika Menon,Bengaluru,Karnataka,Home & Kitchen,Non-stick Tawa,4,699.0,0.2,Card,Delivered,4
+ORD-105605,,Ananya Mishra,Kolkata,West Bengal,Sports,Badminton Racket,3,899.0,0.1,Card,Delivered,4
+ORD-107629,,Meera Shah,Kolkata,West Bengal,Beauty,Hair Oil,1,249.0,0.0,UPI,Delivered,4
+ORD-106758,2025-10-17,Bharat Sinha,Lucknow,Uttar Pradesh,Electronics,Wireless Earbuds,5,1299.0,0.15,UPI,Delivered,4
+ORD-104634,,Deepak Saxena,Hyderabad,Telangana,Books,Exam Guide,2,494.0,0.2,Card,In Transit,
+ORD-105508,,Radhika Sharma,Mumbai,Maharashtra,Electronics,Wireless Earbuds,1,1234.0,0.1,UPI,Delivered,5
+ORD-105613,,Jaya Shah,Hyderabad,Telangana,Electronics,USB-C Cable,1,299.0,0.0,Card,Cancelled,
+ORD-104527,,Swati Yadav,Chennai,Tamil Nadu,Beauty,Lip Balm,2,149.0,0.25,UPI,Delivered,4
