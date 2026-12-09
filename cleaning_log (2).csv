@@ -1,0 +1,8 @@
+Step,Column,Problem found,Rule applied,Rows affected,Why this rule
+1,All columns,Exact duplicate records,Remove exact duplicate rows while keeping the first occurrence,TO_BE_FILLED,Prevents duplicate records from inflating counts and totals.
+2,Date column,Mixed or inconsistent date formats,Parse valid dates and standardize them as YYYY-MM-DD,TO_BE_FILLED,Consistent dates support sorting and time-based analysis.
+3,Text columns,Inconsistent capitalization or whitespace,Trim whitespace and standardize text case where appropriate,TO_BE_FILLED,Consistent labels improve grouping and filtering.
+4,City column,Spelling variants such as Bangalore and Bengaluru,Map verified spelling variants to one standard label,TO_BE_FILLED,Prevents the same city being counted under multiple labels.
+5,Numeric columns,Numbers stored as text or inconsistent number formats,Convert valid values to numeric types and preserve unparseable values for review,TO_BE_FILLED,Numeric types are required for reliable calculations.
+6,Missing-value columns,Missing or blank values,Choose fill, flag, or drop based on the field meaning and document the actual count,TO_BE_FILLED,Missing values must be handled transparently without inventing information.
+7,Validation,Values outside allowed ranges,Flag or correct only when supported by the dataset rules; otherwise retain as missing or exclude with justification,TO_BE_FILLED,Ensures values satisfy documented business constraints.

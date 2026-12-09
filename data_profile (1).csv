@@ -1,0 +1,9 @@
+Column,Raw data type,Missing values,Duplicate values,Notes
+order_id,To be profiled from raw CSV,To be calculated,To be calculated,Check whether order IDs are unique
+customer_name,To be profiled from raw CSV,To be calculated,To be calculated,Review blank customer names
+product,To be profiled from raw CSV,To be calculated,To be calculated,Check spelling and capitalization variants
+category,To be profiled from raw CSV,To be calculated,To be calculated,Standardize category labels where appropriate
+quantity,To be profiled from raw CSV,To be calculated,To be calculated,Check for positive numeric values
+unit_price,To be profiled from raw CSV,To be calculated,To be calculated,Check currency symbols and numeric formatting
+order_date,To be profiled from raw CSV,To be calculated,To be calculated,Check date formats and valid date range
+city,To be profiled from raw CSV,To be calculated,To be calculated,Review spelling variants such as Bangalore/Bengaluru

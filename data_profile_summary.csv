@@ -1,0 +1,11 @@
+Metric,Value
+Source file,retail_orders_raw.csv (provided by user from internship Project Files)
+Raw row count,1251
+Raw column count,13
+Raw exact duplicate rows,37
+Rows after exact duplicate removal,1214
+Rows removed as exact duplicates,37
+Cleaned row count,1214
+Cleaned column count,19
+Cleaned exact duplicate rows,0
+Price median used for imputation,749.0

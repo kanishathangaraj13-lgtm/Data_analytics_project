@@ -1,0 +1,9 @@
+Validation check,Expected result,Actual result,Passed,Notes
+Exact duplicate rows,0 remaining after cleaning,To be calculated,To be calculated,Run clean_data.py; compare raw and cleaned data.
+Unique order identifier (if present),No duplicate IDs,To be calculated,To be calculated,Check the dataset's actual order ID column; skip if no such field exists.
+Date format,All nonblank dates parse successfully,To be calculated,To be calculated,Review invalid or ambiguous date values before standardizing.
+Numeric fields,All nonblank values convert to numeric,To be calculated,To be calculated,"Check quantity, price, discount, and other numeric columns that actually exist."
+Quantity range (if present),Positive quantities,To be calculated,To be calculated,Confirm the business rule before treating zero or negative values as invalid.
+Price range (if present),Non-negative prices,To be calculated,To be calculated,Confirm the business rule and inspect outliers.
+Missing values,No unexplained missing values,To be calculated,To be calculated,Document any blanks intentionally retained.
+Row count,Cleaned count matches raw count minus documented removals,To be calculated,To be calculated,"Explain every removed row, especially exact duplicates."
