@@ -1,0 +1,16 @@
+comparison,group,customers,churned,churn_rate
+Contract,Month-to-month,3955,1658,41.92161820480405
+Contract,One year,1440,135,9.375
+Contract,Two year,1648,62,3.762135922330097
+Tenure,0–12 months,3195,1366,42.75430359937402
+Tenure,13–24 months,488,144,29.508196721311474
+Tenure,25–48 months,937,150,16.008537886872997
+Tenure,49–72 months,2423,195,8.047874535699547
+Payment method,Card (auto),1610,368,22.857142857142858
+Payment method,Cash at store,987,293,29.68591691995947
+Payment method,Net banking (manual),2326,720,30.954428202923474
+Payment method,UPI AutoPay,2120,474,22.358490566037737
+Monthly charge quartile,"(199.329, 507.015]",1761,180,10.221465076660987
+Monthly charge quartile,"(507.015, 771.86]",1761,418,23.736513344690515
+Monthly charge quartile,"(771.86, 978.42]",1760,597,33.92045454545455
+Monthly charge quartile,"(978.42, 1390.26]",1761,660,37.47870528109029
